@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-16 18:06 UTC",
+ "generated_at_utc": "2026-12-16 18:12 UTC",
  "platform": {
   "id": "wiki-repo",
   "kind": "platform",
@@ -128,7 +128,7 @@
      "path": "specs/game-design.md",
      "title": "Core Game Design",
      "section": "specs",
-     "body": "STATUS: draft\n\n# Core Game Design\n\nIndex of the four core systems (named by Brayser in the project thread,\n2026-12-16). Every subcategory slot is a placeholder (**TBD**) until we\nname and define it in the thread, then \"write it up\". Slot IDs (`WG-`,\n`GM-`, `RH-`, `CR-` + number) are stable — fill a row without renumbering\nthe rest, and append rows whenever a new subcategory comes up.\n\n| Category | Subcategories | Page |\n| --- | --- | --- |\n| World Generation | 3 TBD (WG-1..3) | [World Generation](world-generation.md) |\n| The AI Game Master | 3 TBD (GM-1..3) | [The AI Game Master](game-master.md) |\n| Resource Harvesting | 3 TBD (RH-1..3) | [Resource Harvesting](resource-harvesting.md) |\n| Crafting | 3 TBD (CR-1..3) | [Crafting](crafting.md) |\n\n## Fill-in loop\n\n1. Propose the subcategory name + one-line scope in the Discord thread.\n2. When it settles, replace the `TBD` row on that category's page (keep the ID).\n3. Commit → `~/bin/git-backup.sh` → rebuild + deploy the hub.\n"
+     "body": "STATUS: draft\n\n# Core Game Design\n\nIndex of the four core systems (named by Brayser in the project thread,\n2026-12-16). Every subcategory slot is a placeholder (**TBD**) until we\nname and define it in the thread, then \"write it up\". Slot IDs (`WG-`,\n`GM-`, `RH-`, `CR-` + number) are stable — fill a row without renumbering\nthe rest, and append rows whenever a new subcategory comes up.\n\n| Category | Subcategories | Page |\n| --- | --- | --- |\n| World Generation | 4: Geology · Fauna · Flora · Fungi (content TBD) | [World Generation](world-generation.md) |\n| The AI Game Master | 3 TBD (GM-1..3) | [The AI Game Master](game-master.md) |\n| Resource Harvesting | 3 TBD (RH-1..3) | [Resource Harvesting](resource-harvesting.md) |\n| Crafting | 3 TBD (CR-1..3) | [Crafting](crafting.md) |\n\n## Fill-in loop\n\n1. Propose the subcategory name + one-line scope in the Discord thread.\n2. When it settles, replace the `TBD` row on that category's page (keep the ID).\n3. Commit → `~/bin/git-backup.sh` → rebuild + deploy the hub.\n"
     },
     {
      "path": "specs/game-master.md",
@@ -146,7 +146,7 @@
      "path": "specs/world-generation.md",
      "title": "World Generation",
      "section": "specs",
-     "body": "STATUS: drafting — general description settled 2026-12-16; subcategories still TBD\n\n# World Generation\n\n**Role:** TBD\n\n## General description\n\nWorld generation ships as a **two-phase prototype**:\n\n- **Phase 1 — textureless, TRON-style.** Nature is represented digitally,\n  built from primitives (grid terrain, geometry-instanced trees, rocks,\n  water) with a glow-on-dark look instead of natural materials. It is a\n  dev scaffold **and** a production solution: the same mode analyzes live\n  world data without paying the cost of rendering all visuals.\n- **Phase 2 — textured.** The same generated world with real\n  textures/materials swapped in. Visual pass only — generation logic is\n  shared across both phases, so phase 2 never regenerates the world.\n\n**Engine:** Godot (project-wide choice — see\n[ADR-0001](../decisions/0001-engine-godot.md)).\n\n## Subcategories\n\nAll TBD (IDs stable; append more anytime):\n\n- WG-1 — TBD\n- WG-2 — TBD\n- WG-3 — TBD\n\nBack: [Core Game Design](game-design.md)\n"
+     "body": "STATUS: drafting — general description + subcategory names settled 2026-12-16; subcategory content still TBD\n\n# World Generation\n\n**Role:** TBD\n\n## General description\n\nWorld generation ships as a **two-phase prototype**:\n\n- **Phase 1 — textureless, TRON-style.** Nature is represented digitally,\n  built from primitives (grid terrain, geometry-instanced trees, rocks,\n  water) with a glow-on-dark look instead of natural materials. It is a\n  dev scaffold **and** a production solution: the same mode analyzes live\n  world data without paying the cost of rendering all visuals.\n- **Phase 2 — textured.** The same generated world with real\n  textures/materials swapped in. Visual pass only — generation logic is\n  shared across both phases, so phase 2 never regenerates the world.\n\n**Engine:** Godot (project-wide choice — see\n[ADR-0001](../decisions/0001-engine-godot.md)).\n\n## Subcategories\n\nNames settled 2026-12-16; each subcategory's content is still TBD\n(IDs stable; append more anytime):\n\n- WG-1 — Geology\n- WG-2 — Fauna\n- WG-3 — Flora\n- WG-4 — Fungi\n\nBack: [Core Game Design](game-design.md)\n"
     }
    ]
   },
