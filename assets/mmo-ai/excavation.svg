@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 420" font-family="Segoe UI, Arial, sans-serif">
+  <rect x="1" y="1" width="878" height="418" rx="12" fill="#0b0f16" stroke="#223349" stroke-width="2"/>
+  <text x="34" y="38" fill="#cfe6f5" font-size="17" font-weight="bold">Excavation = editing curves (plan view)</text>
+
+  <!-- before -->
+  <rect x="30" y="64" width="390" height="250" rx="8" fill="#121a26" stroke="#223349"/>
+  <text x="225" y="92" fill="#7e93a8" font-size="14" text-anchor="middle">BEFORE</text>
+  <ellipse cx="225" cy="196" rx="140" ry="82" fill="none" stroke="#46e6ff" stroke-opacity="0.22" stroke-width="7"/>
+  <ellipse cx="225" cy="196" rx="140" ry="82" fill="none" stroke="#46e6ff" stroke-width="2.5"/>
+  <ellipse cx="222" cy="190" rx="92" ry="54" fill="none" stroke="#46e6ff" stroke-width="2.5"/>
+  <ellipse cx="218" cy="184" rx="48" ry="28" fill="none" stroke="#46e6ff" stroke-width="2.5"/>
+  <text x="300" y="112" fill="#7e93a8" font-size="13">level 1</text>
+  <text x="288" y="150" fill="#7e93a8" font-size="13">level 2</text>
+  <text x="252" y="182" fill="#7e93a8" font-size="13">3</text>
+
+  <!-- after -->
+  <rect x="460" y="64" width="390" height="250" rx="8" fill="#121a26" stroke="#223349"/>
+  <text x="655" y="92" fill="#7e93a8" font-size="14" text-anchor="middle">AFTER — dug 1 m</text>
+  <ellipse cx="655" cy="196" rx="140" ry="82" fill="none" stroke="#46e6ff" stroke-opacity="0.22" stroke-width="7"/>
+  <ellipse cx="655" cy="196" rx="140" ry="82" fill="none" stroke="#46e6ff" stroke-width="2.5"/>
+  <ellipse cx="652" cy="190" rx="92" ry="54" fill="none" stroke="#46e6ff" stroke-width="2.5"/>
+  <ellipse cx="648" cy="184" rx="48" ry="28" fill="none" stroke="#ff9f43" stroke-opacity="0.22" stroke-width="7"/>
+  <ellipse cx="648" cy="184" rx="34" ry="19" fill="none" stroke="#ff9f43" stroke-width="2.5"/>
+  <text x="730" y="112" fill="#7e93a8" font-size="13">level 1</text>
+  <text x="598" y="184" fill="#ff9f43" font-size="13">new loop · level 0</text>
+
+  <text x="225" y="348" fill="#cfe6f5" font-size="15" font-weight="bold" text-anchor="middle">digging a pit</text>
+  <text x="225" y="370" fill="#7e93a8" font-size="14" text-anchor="middle">= insert a closed loop one level lower</text>
+  <text x="655" y="348" fill="#cfe6f5" font-size="15" font-weight="bold" text-anchor="middle">tunnel entry</text>
+  <text x="655" y="370" fill="#7e93a8" font-size="14" text-anchor="middle">= an open curve pair</text>
+
+  <text x="34" y="400" fill="#7e93a8" font-size="13">excavation edits land as direct curve rewrites · 1 m steps this phase · server-authoritative, per-region locked (multiplayer day 0)</text>
+</svg>

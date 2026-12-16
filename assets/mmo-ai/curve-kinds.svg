@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" font-family="Segoe UI, Arial, sans-serif">
+  <rect x="1" y="1" width="898" height="418" rx="12" fill="#0b0f16" stroke="#223349" stroke-width="2"/>
+  <text x="34" y="38" fill="#cfe6f5" font-size="17" font-weight="bold">The two curve kinds</text>
+
+  <!-- closed panel -->
+  <rect x="30" y="64" width="390" height="236" rx="8" fill="#121a26" stroke="#223349"/>
+  <rect x="46" y="80" width="358" height="204" fill="none" stroke="#1b2939" stroke-dasharray="5 5"/>
+  <ellipse cx="225" cy="182" rx="120" ry="66" fill="none" stroke="#46e6ff" stroke-opacity="0.22" stroke-width="7"/>
+  <ellipse cx="225" cy="182" rx="120" ry="66" fill="none" stroke="#46e6ff" stroke-width="2.5"/>
+  <ellipse cx="222" cy="176" rx="62" ry="32" fill="none" stroke="#7bff7b" stroke-width="2.5"/>
+  <text x="196" y="120" fill="#46e6ff" font-size="14">level 8</text>
+  <text x="208" y="172" fill="#7bff7b" font-size="14">12</text>
+  <text x="225" y="330" fill="#cfe6f5" font-size="15" font-weight="bold" text-anchor="middle">CLOSED — enclosed bands</text>
+  <text x="225" y="352" fill="#7e93a8" font-size="14" text-anchor="middle">hill tops · islands · pit walls</text>
+
+  <!-- open panel -->
+  <rect x="480" y="64" width="390" height="236" rx="8" fill="#121a26" stroke="#223349"/>
+  <rect x="496" y="80" width="358" height="204" fill="none" stroke="#1b2939" stroke-dasharray="5 5"/>
+  <path d="M 496 150 C 570 122, 640 204, 720 172 S 818 140, 854 162" fill="none" stroke="#ff5ad1" stroke-opacity="0.22" stroke-width="7"/>
+  <path d="M 496 150 C 570 122, 640 204, 720 172 S 818 140, 854 162" fill="none" stroke="#ff5ad1" stroke-width="2.5"/>
+  <path d="M 496 236 C 560 214, 650 288, 730 258 S 812 232, 854 254" fill="none" stroke="#ff9f43" stroke-width="2.5"/>
+  <text x="700" y="150" fill="#ff5ad1" font-size="14">cliff / ridge</text>
+  <text x="690" y="286" fill="#ff9f43" font-size="14">tunnel pair</text>
+  <text x="675" y="330" fill="#cfe6f5" font-size="15" font-weight="bold" text-anchor="middle">OPEN — runs to/over the map edge</text>
+  <text x="675" y="352" fill="#7e93a8" font-size="14" text-anchor="middle">cliffs · ridges · tunnels cutting through</text>
+
+  <text x="34" y="396" fill="#7e93a8" font-size="13">dashed box = map edge · both kinds live in the same numeric store and mix freely</text>
+</svg>

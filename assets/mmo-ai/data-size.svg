@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 400" font-family="Segoe UI, Arial, sans-serif">
+  <rect x="1" y="1" width="878" height="398" rx="12" fill="#0b0f16" stroke="#223349" stroke-width="2"/>
+  <text x="34" y="38" fill="#cfe6f5" font-size="17" font-weight="bold">Same 1 km² map — stored two ways</text>
+
+  <!-- row 1 -->
+  <text x="34" y="120" fill="#cfe6f5" font-size="14">elevation grid · float32 · 1 m cells</text>
+  <rect x="34" y="130" width="173" height="30" rx="4" fill="#2a3b52" stroke="#5b7ba0"/>
+  <text x="215" y="151" fill="#cfe6f5" font-size="14">≈ 3.9 MB</text>
+
+  <!-- row 2 -->
+  <text x="34" y="200" fill="#cfe6f5" font-size="14">same grid stored as JSON</text>
+  <rect x="34" y="210" width="520" height="30" rx="4" fill="#2a3b52" stroke="#5b7ba0"/>
+  <text x="562" y="231" fill="#cfe6f5" font-size="14">≈ 11.7 MB</text>
+
+  <!-- row 3 -->
+  <text x="34" y="280" fill="#7bff7b" font-size="14">contour curves · ~20 levels × ~40 points</text>
+  <rect x="34" y="290" width="4" height="30" rx="2" fill="#7bff7b"/>
+  <line x1="38" y1="305" x2="120" y2="305" stroke="#7bff7b" stroke-dasharray="3 4" stroke-width="1.5"/>
+  <text x="128" y="311" fill="#7bff7b" font-size="14">≈ 10 KB</text>
+
+  <line x1="34" y1="330" x2="554" y2="330" stroke="#223349"/>
+  <text x="34" y="354" fill="#cfe6f5" font-size="14" font-weight="bold">≈ 400× smaller (float32) · ≈ 1,200× (JSON)</text>
+  <text x="34" y="376" fill="#7e93a8" font-size="12">green bar clipped at 4 px — at true scale it is invisible; cost moved from storage to compute</text>
+</svg>
