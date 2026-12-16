@@ -74,6 +74,16 @@ body { background: var(--bg); color: var(--text); font: 15px/1.65 -apple-system,
 #content th { background: var(--panel2); }
 #content img { max-width: 100%; border-radius: 8px; }
 #content .crumb { color: var(--muted); font-size: 12px; margin-bottom: 6px; font-family: var(--code, monospace); }
+
+/* collapsible h3+table blocks (closed by default) */
+#content details.coll { margin: 14px 0; border: 1px solid var(--border); border-radius: 8px; overflow: hidden; }
+#content details.coll > summary { cursor: pointer; padding: 10px 14px; background: var(--panel2); color: var(--accent); list-style: none; user-select: none; }
+#content details.coll > summary::-webkit-details-marker { display: none; }
+#content details.coll > summary::after { content: "▸"; margin-left: 8px; color: var(--muted); }
+#content details.coll[open] > summary::after { content: "▾"; }
+#content details.coll > summary h3 { display: inline; margin: 0; border: none; padding: 0; font-size: 15px; }
+#content details.coll > table { margin: 0; }
+#content details.coll > table:first-child td { border-top: none; }
 mark { background: var(--accent); color: var(--bg); border-radius: 3px; }
 .empty { color: var(--muted); text-align: center; margin-top: 40vh; }
 

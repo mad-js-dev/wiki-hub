@@ -113,6 +113,7 @@ function show() {
   const active = navEl().querySelector(".page.active");
   if (active && active.scrollIntoView) active.scrollIntoView({ block: "nearest" });
   wireAnchors();
+  collapseTables();
 }
 
 /* markdown links stay inside the SPA when they point at bundled pages */
@@ -127,6 +128,24 @@ function wireAnchors() {
     } else if (href.startsWith("http")) {
       a.target = "_blank"; a.rel = "noopener";
     }
+  });
+}
+
+/* any "###" heading directly followed by a table collapses into a
+   <details> block (heading = toggle, closed by default) */
+function collapseTables() {
+  const c = $("#content");
+  [...c.children].forEach((el) => {
+    if (el.tagName !== "H3") return;
+    const tbl = el.nextElementSibling;
+    if (!tbl || tbl.tagName !== "TABLE") return;
+    const det = document.createElement("details");
+    det.className = "coll";
+    const sum = document.createElement("summary");
+    sum.appendChild(el);
+    det.appendChild(sum);
+    det.appendChild(tbl);
+    c.insertBefore(det, el);
   });
 }
 
