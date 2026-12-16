@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-16 17:24 UTC",
+ "generated_at_utc": "2026-12-16 17:51 UTC",
  "platform": {
   "id": "wiki-repo",
   "kind": "platform",
@@ -113,9 +113,9 @@
     },
     {
      "path": "specs/game-design.md",
-     "title": "Core Game Design — categories & subcategory skeleton",
+     "title": "Core Game Design",
      "section": "specs",
-     "body": "STATUS: draft\n\n# Core Game Design — categories & subcategory skeleton\n\nStructure only. The four top-level systems below were named by Brayser in\nthe project thread (2026-12-16); every subcategory slot is a placeholder\n(**TBD**) until we name and define it in the thread, then \"write it up\"\nhere. Slot IDs (`WG-`, `GM-`, `RH-`, `CR-` + number) are stable — fill a\nrow without renumbering the rest, and append rows to any category\nwhenever a new subcategory comes up.\n\n| # | Category | Subcategories defined | Page |\n| --- | --- | --- | --- |\n| 1 | World Generation | 0 / 3 (all TBD) | below |\n| 2 | The AI Game Master | 0 / 3 (all TBD) | below |\n| 3 | Resource Harvesting | 0 / 3 (all TBD) | below |\n| 4 | Crafting | 0 / 3 (all TBD) | below |\n\n## 1 — World Generation\n\n**Role:** TBD\n\nSubcategories — all TBD:\n\n- WG-1 — TBD\n- WG-2 — TBD\n- WG-3 — TBD\n\n## 2 — The AI Game Master\n\n**Role:** TBD\n\nSubcategories — all TBD:\n\n- GM-1 — TBD\n- GM-2 — TBD\n- GM-3 — TBD\n\n## 3 — Resource Harvesting\n\n**Role:** TBD\n\nSubcategories — all TBD:\n\n- RH-1 — TBD\n- RH-2 — TBD\n- RH-3 — TBD\n\n## 4 — Crafting\n\n**Role:** TBD\n\nSubcategories — all TBD:\n\n- CR-1 — TBD\n- CR-2 — TBD\n- CR-3 — TBD\n\n## Fill-in loop\n\n1. Propose the subcategory name + one-line scope in the Discord thread.\n2. When it settles, replace the `TBD` row in this doc (keep the ID).\n3. Commit → `~/bin/git-backup.sh` → rebuild + deploy the hub.\n"
+     "body": "STATUS: draft\n\n# Core Game Design\n\nStructure only. The four top-level systems below were named by Brayser in\nthe project thread (2026-12-16); every subcategory slot is a placeholder\n(**TBD**) until we name and define it in the thread, then \"write it up\"\nhere. Slot IDs (`WG-`, `GM-`, `RH-`, `CR-` + number) are stable — fill a\nrow without renumbering the rest, and append rows to any category\nwhenever a new subcategory comes up.\n\n| # | Category | Subcategories defined | Page |\n| --- | --- | --- | --- |\n| 1 | World Generation | 0 / 3 (all TBD) | below |\n| 2 | The AI Game Master | 0 / 3 (all TBD) | below |\n| 3 | Resource Harvesting | 0 / 3 (all TBD) | below |\n| 4 | Crafting | 0 / 3 (all TBD) | below |\n\n## 1 — World Generation\n\n**Role:** TBD\n\nSubcategories — all TBD:\n\n- WG-1 — TBD\n- WG-2 — TBD\n- WG-3 — TBD\n\n## 2 — The AI Game Master\n\n**Role:** TBD\n\nSubcategories — all TBD:\n\n- GM-1 — TBD\n- GM-2 — TBD\n- GM-3 — TBD\n\n## 3 — Resource Harvesting\n\n**Role:** TBD\n\nSubcategories — all TBD:\n\n- RH-1 — TBD\n- RH-2 — TBD\n- RH-3 — TBD\n\n## 4 — Crafting\n\n**Role:** TBD\n\nSubcategories — all TBD:\n\n- CR-1 — TBD\n- CR-2 — TBD\n- CR-3 — TBD\n\n## Fill-in loop\n\n1. Propose the subcategory name + one-line scope in the Discord thread.\n2. When it settles, replace the `TBD` row in this doc (keep the ID).\n3. Commit → `~/bin/git-backup.sh` → rebuild + deploy the hub.\n"
     }
    ]
   },
