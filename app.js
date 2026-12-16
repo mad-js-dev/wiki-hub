@@ -142,10 +142,10 @@ function collapseTables() {
     const det = document.createElement("details");
     det.className = "coll";
     const sum = document.createElement("summary");
-    sum.appendChild(el);
     det.appendChild(sum);
-    det.appendChild(tbl);
-    c.insertBefore(det, el);
+    c.insertBefore(det, el);   // anchor BEFORE moving children in
+    sum.appendChild(el);       // heading moves into the summary
+    det.appendChild(tbl);      // table moves inside the closed block
   });
 }
 
