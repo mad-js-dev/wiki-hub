@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-16 17:51 UTC",
+ "generated_at_utc": "2026-12-16 17:52 UTC",
  "platform": {
   "id": "wiki-repo",
   "kind": "platform",
@@ -112,10 +112,34 @@
      "body": "# MMO Fusion AI\n\nAI-driven MMO project, migrating from a local development workspace\n(note from Brayser, 2026-12-16).\n\n- Status: wip — being migrated in. Specs and decisions land here as they\n  are written up from the project's Discord thread.\n"
     },
     {
+     "path": "specs/crafting.md",
+     "title": "Crafting",
+     "section": "specs",
+     "body": "STATUS: draft\n\n# Crafting\n\n**Role:** TBD\n\nSubcategories — all TBD (IDs stable; append more anytime):\n\n- CR-1 — TBD\n- CR-2 — TBD\n- CR-3 — TBD\n\nBack: [Core Game Design](game-design.md)\n"
+    },
+    {
      "path": "specs/game-design.md",
      "title": "Core Game Design",
      "section": "specs",
-     "body": "STATUS: draft\n\n# Core Game Design\n\nStructure only. The four top-level systems below were named by Brayser in\nthe project thread (2026-12-16); every subcategory slot is a placeholder\n(**TBD**) until we name and define it in the thread, then \"write it up\"\nhere. Slot IDs (`WG-`, `GM-`, `RH-`, `CR-` + number) are stable — fill a\nrow without renumbering the rest, and append rows to any category\nwhenever a new subcategory comes up.\n\n| # | Category | Subcategories defined | Page |\n| --- | --- | --- | --- |\n| 1 | World Generation | 0 / 3 (all TBD) | below |\n| 2 | The AI Game Master | 0 / 3 (all TBD) | below |\n| 3 | Resource Harvesting | 0 / 3 (all TBD) | below |\n| 4 | Crafting | 0 / 3 (all TBD) | below |\n\n## 1 — World Generation\n\n**Role:** TBD\n\nSubcategories — all TBD:\n\n- WG-1 — TBD\n- WG-2 — TBD\n- WG-3 — TBD\n\n## 2 — The AI Game Master\n\n**Role:** TBD\n\nSubcategories — all TBD:\n\n- GM-1 — TBD\n- GM-2 — TBD\n- GM-3 — TBD\n\n## 3 — Resource Harvesting\n\n**Role:** TBD\n\nSubcategories — all TBD:\n\n- RH-1 — TBD\n- RH-2 — TBD\n- RH-3 — TBD\n\n## 4 — Crafting\n\n**Role:** TBD\n\nSubcategories — all TBD:\n\n- CR-1 — TBD\n- CR-2 — TBD\n- CR-3 — TBD\n\n## Fill-in loop\n\n1. Propose the subcategory name + one-line scope in the Discord thread.\n2. When it settles, replace the `TBD` row in this doc (keep the ID).\n3. Commit → `~/bin/git-backup.sh` → rebuild + deploy the hub.\n"
+     "body": "STATUS: draft\n\n# Core Game Design\n\nIndex of the four core systems (named by Brayser in the project thread,\n2026-12-16). Every subcategory slot is a placeholder (**TBD**) until we\nname and define it in the thread, then \"write it up\". Slot IDs (`WG-`,\n`GM-`, `RH-`, `CR-` + number) are stable — fill a row without renumbering\nthe rest, and append rows whenever a new subcategory comes up.\n\n| Category | Subcategories | Page |\n| --- | --- | --- |\n| World Generation | 3 TBD (WG-1..3) | [World Generation](world-generation.md) |\n| The AI Game Master | 3 TBD (GM-1..3) | [The AI Game Master](game-master.md) |\n| Resource Harvesting | 3 TBD (RH-1..3) | [Resource Harvesting](resource-harvesting.md) |\n| Crafting | 3 TBD (CR-1..3) | [Crafting](crafting.md) |\n\n## Fill-in loop\n\n1. Propose the subcategory name + one-line scope in the Discord thread.\n2. When it settles, replace the `TBD` row on that category's page (keep the ID).\n3. Commit → `~/bin/git-backup.sh` → rebuild + deploy the hub.\n"
+    },
+    {
+     "path": "specs/game-master.md",
+     "title": "The AI Game Master",
+     "section": "specs",
+     "body": "STATUS: draft\n\n# The AI Game Master\n\n**Role:** TBD\n\nSubcategories — all TBD (IDs stable; append more anytime):\n\n- GM-1 — TBD\n- GM-2 — TBD\n- GM-3 — TBD\n\nBack: [Core Game Design](game-design.md)\n"
+    },
+    {
+     "path": "specs/resource-harvesting.md",
+     "title": "Resource Harvesting",
+     "section": "specs",
+     "body": "STATUS: draft\n\n# Resource Harvesting\n\n**Role:** TBD\n\nSubcategories — all TBD (IDs stable; append more anytime):\n\n- RH-1 — TBD\n- RH-2 — TBD\n- RH-3 — TBD\n\nBack: [Core Game Design](game-design.md)\n"
+    },
+    {
+     "path": "specs/world-generation.md",
+     "title": "World Generation",
+     "section": "specs",
+     "body": "STATUS: draft\n\n# World Generation\n\n**Role:** TBD\n\nSubcategories — all TBD (IDs stable; append more anytime):\n\n- WG-1 — TBD\n- WG-2 — TBD\n- WG-3 — TBD\n\nBack: [Core Game Design](game-design.md)\n"
     }
    ]
   },
