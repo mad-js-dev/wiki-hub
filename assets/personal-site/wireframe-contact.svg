@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 470" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <pattern id="g" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M60 0H0V60" fill="none" stroke="#1b2939" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect x="6" y="6" width="868" height="458" rx="12" fill="#0b0f16"/>
+  <rect x="6" y="6" width="868" height="458" rx="12" fill="url(#g)" opacity="0.5"/>
+  <rect x="6" y="6" width="868" height="458" rx="12" fill="none" stroke="#223349" stroke-width="2.5"/>
+  <text x="24" y="32" font-size="13" fill="#7e93a8">PG-5 · CONTACT — DESKTOP WIREFRAME v1 (PROPOSAL)</text>
+  <text x="820" y="32" font-size="13" fill="#4a5e75" text-anchor="end">ONE SINGLE SITE</text>
+
+  <!-- header chrome -->
+  <rect x="24" y="42" width="832" height="40" rx="8" fill="#121a26" stroke="#223349"/>
+  <rect x="36" y="52" width="112" height="21" rx="5" fill="none" stroke="#46e6ff" stroke-dasharray="4 3"/>
+  <text x="92" y="66" font-size="11" fill="#7e93a8" text-anchor="middle">LOGO</text>
+  <rect x="156" y="59" width="90" height="8" rx="4" fill="#223349"/>
+  <rect x="506" y="52" width="52" height="21" rx="5" fill="none" stroke="#2a3c55"/>
+  <text x="532" y="66" font-size="11" fill="#7e93a8" text-anchor="middle">HOME</text>
+  <rect x="566" y="52" width="52" height="21" rx="5" fill="none" stroke="#2a3c55"/>
+  <text x="592" y="66" font-size="11" fill="#7e93a8" text-anchor="middle">BLOG</text>
+  <rect x="626" y="52" width="78" height="21" rx="5" fill="none" stroke="#2a3c55"/>
+  <text x="665" y="66" font-size="11" fill="#7e93a8" text-anchor="middle">PORTFOLIO</text>
+  <rect x="712" y="52" width="40" height="21" rx="5" fill="none" stroke="#2a3c55"/>
+  <text x="732" y="66" font-size="11" fill="#7e93a8" text-anchor="middle">CV</text>
+  <rect x="760" y="52" width="64" height="21" rx="5" fill="none" stroke="#ffd166" stroke-width="7" stroke-opacity="0.22"/>
+  <rect x="760" y="52" width="64" height="21" rx="5" fill="#ffd166" fill-opacity="0.1" stroke="#ffd166" stroke-width="2"/>
+  <text x="792" y="66" font-size="11" fill="#ffd166" text-anchor="middle">CONTACT</text>
+
+  <!-- contact form -->
+  <rect x="24" y="96" width="520" height="294" rx="8" fill="#121a26" stroke="#223349"/>
+  <text x="40" y="118" font-size="12" fill="#7e93a8">CONTACT FORM (PG-5.1 TBD)</text>
+  <text x="40" y="138" font-size="10" fill="#4a5e75">NAME *</text>
+  <rect x="40" y="144" width="464" height="24" rx="6" fill="#0e1520" stroke="#2a3c55"/>
+  <text x="40" y="182" font-size="10" fill="#4a5e75">EMAIL *</text>
+  <rect x="40" y="188" width="464" height="24" rx="6" fill="#0e1520" stroke="#2a3c55"/>
+  <text x="40" y="226" font-size="10" fill="#4a5e75">SUBJECT</text>
+  <rect x="40" y="232" width="464" height="24" rx="6" fill="#0e1520" stroke="#2a3c55"/>
+  <text x="40" y="270" font-size="10" fill="#4a5e75">MESSAGE *</text>
+  <rect x="40" y="276" width="464" height="60" rx="6" fill="#0e1520" stroke="#2a3c55"/>
+  <rect x="40" y="350" width="124" height="28" rx="6" fill="none" stroke="#ffd166" stroke-width="7" stroke-opacity="0.22"/>
+  <rect x="40" y="350" width="124" height="28" rx="6" fill="#ffd166" fill-opacity="0.18" stroke="#ffd166" stroke-width="2"/>
+  <text x="102" y="368" font-size="11" fill="#ffd166" text-anchor="middle">SEND MESSAGE</text>
+  <text x="504" y="368" font-size="10" fill="#4a5e75" text-anchor="end">SPAM CHECK (PG-5.2 TBD)</text>
+
+  <!-- right column -->
+  <rect x="560" y="96" width="272" height="126" rx="8" fill="#121a26" stroke="#223349"/>
+  <text x="576" y="116" font-size="12" fill="#7e93a8">DIRECT CHANNELS (PG-5.1 TBD)</text>
+  <rect x="576" y="126" width="22" height="22" rx="5" fill="none" stroke="#2a3c55"/>
+  <text x="587" y="141" font-size="10" fill="#7e93a8" text-anchor="middle">@</text>
+  <rect x="608" y="133" width="180" height="8" rx="4" fill="#223349"/>
+  <rect x="576" y="158" width="22" height="22" rx="5" fill="none" stroke="#2a3c55"/>
+  <text x="587" y="173" font-size="10" fill="#7e93a8" text-anchor="middle">IN</text>
+  <rect x="608" y="165" width="150" height="8" rx="4" fill="#223349"/>
+  <rect x="576" y="190" width="22" height="22" rx="5" fill="none" stroke="#2a3c55"/>
+  <text x="587" y="205" font-size="10" fill="#7e93a8" text-anchor="middle">GH</text>
+  <rect x="608" y="197" width="160" height="8" rx="4" fill="#223349"/>
+  <rect x="560" y="230" width="272" height="76" rx="8" fill="#121a26" stroke="#223349"/>
+  <text x="576" y="250" font-size="12" fill="#7e93a8">PROFESSIONAL LINKS (PG-5.2 TBD)</text>
+  <rect x="576" y="258" width="74" height="20" rx="10" fill="none" stroke="#2a3c55"/>
+  <text x="613" y="272" font-size="10" fill="#7e93a8" text-anchor="middle">LINKEDIN</text>
+  <rect x="658" y="258" width="62" height="20" rx="10" fill="none" stroke="#2a3c55"/>
+  <text x="689" y="272" font-size="10" fill="#7e93a8" text-anchor="middle">GITHUB</text>
+  <rect x="728" y="258" width="30" height="20" rx="10" fill="none" stroke="#2a3c55"/>
+  <text x="743" y="272" font-size="10" fill="#7e93a8" text-anchor="middle">X</text>
+  <rect x="576" y="288" width="200" height="8" rx="4" fill="#223349"/>
+  <rect x="560" y="314" width="272" height="76" rx="8" fill="#121a26" stroke="#223349"/>
+  <text x="576" y="334" font-size="12" fill="#7e93a8">AVAILABILITY (PG-5.2 TBD)</text>
+  <rect x="576" y="342" width="112" height="22" rx="11" fill="#7bff7b" fill-opacity="0.12" stroke="#7bff7b" stroke-width="2"/>
+  <text x="632" y="357" font-size="10" fill="#7bff7b" text-anchor="middle">OPEN TO WORK</text>
+  <rect x="700" y="348" width="104" height="8" rx="4" fill="#223349"/>
+  <rect x="576" y="372" width="210" height="8" rx="4" fill="#223349"/>
+
+  <!-- footer chrome -->
+  <rect x="24" y="414" width="832" height="32" rx="8" fill="#121a26" stroke="#223349"/>
+  <text x="40" y="434" font-size="11" fill="#7e93a8">FOOTER — COPYRIGHT · QUICK LINKS · SOCIAL ICONS</text>
+  <text x="840" y="434" font-size="11" fill="#4a5e75" text-anchor="end">© 2026</text>
+</svg>

@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 470" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <pattern id="g" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M60 0H0V60" fill="none" stroke="#1b2939" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect x="6" y="6" width="868" height="458" rx="12" fill="#0b0f16"/>
+  <rect x="6" y="6" width="868" height="458" rx="12" fill="url(#g)" opacity="0.5"/>
+  <rect x="6" y="6" width="868" height="458" rx="12" fill="none" stroke="#223349" stroke-width="2.5"/>
+  <text x="24" y="32" font-size="13" fill="#7e93a8">PG-2 · BLOG — DESKTOP WIREFRAME v1 (PROPOSAL)</text>
+  <text x="820" y="32" font-size="13" fill="#4a5e75" text-anchor="end">ONE SINGLE SITE</text>
+
+  <!-- header chrome -->
+  <rect x="24" y="42" width="832" height="40" rx="8" fill="#121a26" stroke="#223349"/>
+  <rect x="36" y="52" width="112" height="21" rx="5" fill="none" stroke="#46e6ff" stroke-dasharray="4 3"/>
+  <text x="92" y="66" font-size="11" fill="#7e93a8" text-anchor="middle">LOGO</text>
+  <rect x="156" y="59" width="90" height="8" rx="4" fill="#223349"/>
+  <rect x="506" y="52" width="52" height="21" rx="5" fill="none" stroke="#2a3c55"/>
+  <text x="532" y="66" font-size="11" fill="#7e93a8" text-anchor="middle">HOME</text>
+  <rect x="566" y="52" width="52" height="21" rx="5" fill="none" stroke="#ff9f43" stroke-width="7" stroke-opacity="0.22"/>
+  <rect x="566" y="52" width="52" height="21" rx="5" fill="#ff9f43" fill-opacity="0.1" stroke="#ff9f43" stroke-width="2"/>
+  <text x="592" y="66" font-size="11" fill="#ff9f43" text-anchor="middle">BLOG</text>
+  <rect x="626" y="52" width="78" height="21" rx="5" fill="none" stroke="#2a3c55"/>
+  <text x="665" y="66" font-size="11" fill="#7e93a8" text-anchor="middle">PORTFOLIO</text>
+  <rect x="712" y="52" width="40" height="21" rx="5" fill="none" stroke="#2a3c55"/>
+  <text x="732" y="66" font-size="11" fill="#7e93a8" text-anchor="middle">CV</text>
+  <rect x="760" y="52" width="64" height="21" rx="5" fill="none" stroke="#2a3c55"/>
+  <text x="792" y="66" font-size="11" fill="#7e93a8" text-anchor="middle">CONTACT</text>
+
+  <!-- post stream -->
+  <rect x="24" y="96" width="560" height="294" rx="8" fill="#121a26" stroke="#223349"/>
+  <text x="40" y="118" font-size="12" fill="#7e93a8">POST STREAM — DEVLOG + ARTICLES (PG-2.1 TBD)</text>
+  <rect x="40" y="126" width="86" height="24" rx="12" fill="#ff9f43" fill-opacity="0.15" stroke="#ff9f43" stroke-width="2"/>
+  <text x="83" y="142" font-size="11" fill="#ff9f43" text-anchor="middle">DEVLOG</text>
+  <rect x="134" y="126" width="176" height="24" rx="12" fill="none" stroke="#2a3c55"/>
+  <text x="222" y="142" font-size="11" fill="#7e93a8" text-anchor="middle">ARTICLES / USE CASES</text>
+  <rect x="318" y="126" width="52" height="24" rx="12" fill="none" stroke="#2a3c55"/>
+  <text x="344" y="142" font-size="11" fill="#7e93a8" text-anchor="middle">ALL</text>
+  <rect x="40" y="162" width="528" height="76" rx="8" fill="#0e1520" stroke="#ff9f43" stroke-width="7" stroke-opacity="0.22"/>
+  <rect x="40" y="162" width="528" height="76" rx="8" fill="#0e1520" stroke="#ff9f43" stroke-width="2"/>
+  <rect x="54" y="174" width="300" height="12" rx="4" fill="#2a3c55"/>
+  <text x="54" y="205" font-size="10" fill="#ff9f43">FEATURED · DEVLOG · 2026-12-17</text>
+  <rect x="54" y="214" width="480" height="8" rx="4" fill="#223349"/>
+  <rect x="54" y="226" width="420" height="8" rx="4" fill="#223349"/>
+  <circle cx="52" cy="264" r="4" fill="#ff9f43"/>
+  <rect x="64" y="256" width="280" height="10" rx="4" fill="#223349"/>
+  <text x="556" y="266" font-size="10" fill="#4a5e75" text-anchor="end">12-14 · DEVLOG</text>
+  <circle cx="52" cy="296" r="4" fill="#ff9f43"/>
+  <rect x="64" y="288" width="260" height="10" rx="4" fill="#223349"/>
+  <text x="556" y="298" font-size="10" fill="#4a5e75" text-anchor="end">12-10 · DEVLOG</text>
+  <circle cx="52" cy="328" r="4" fill="#ff5ad1"/>
+  <rect x="64" y="320" width="300" height="10" rx="4" fill="#223349"/>
+  <text x="556" y="330" font-size="10" fill="#4a5e75" text-anchor="end">12-03 · ARTICLE</text>
+  <circle cx="52" cy="360" r="4" fill="#ff5ad1"/>
+  <rect x="64" y="352" width="250" height="10" rx="4" fill="#223349"/>
+  <text x="556" y="362" font-size="10" fill="#4a5e75" text-anchor="end">11-28 · ARTICLE</text>
+
+  <!-- sidebar -->
+  <rect x="600" y="96" width="232" height="96" rx="8" fill="#121a26" stroke="#223349"/>
+  <text x="616" y="118" font-size="12" fill="#7e93a8">ABOUT ME</text>
+  <circle cx="640" cy="156" r="18" fill="#0e1520" stroke="#7e93a8" stroke-dasharray="5 4"/>
+  <rect x="668" y="144" width="120" height="8" rx="4" fill="#223349"/>
+  <rect x="668" y="160" width="100" height="8" rx="4" fill="#223349"/>
+  <rect x="600" y="200" width="232" height="110" rx="8" fill="#121a26" stroke="#ff9f43" stroke-width="7" stroke-opacity="0.22"/>
+  <rect x="600" y="200" width="232" height="110" rx="8" fill="#121a26" stroke="#ff9f43" stroke-width="2"/>
+  <text x="616" y="222" font-size="12" fill="#ff9f43">LINKEDIN HOOK (PG-2.2 TBD)</text>
+  <rect x="616" y="232" width="56" height="22" rx="5" fill="none" stroke="#2a3c55"/>
+  <text x="644" y="247" font-size="10" fill="#7e93a8" text-anchor="middle">SHARE</text>
+  <rect x="680" y="232" width="48" height="22" rx="5" fill="none" stroke="#2a3c55"/>
+  <text x="704" y="247" font-size="10" fill="#7e93a8" text-anchor="middle">POST</text>
+  <rect x="736" y="232" width="66" height="22" rx="5" fill="none" stroke="#2a3c55"/>
+  <text x="769" y="247" font-size="10" fill="#7e93a8" text-anchor="middle">OG CARD</text>
+  <rect x="616" y="266" width="190" height="8" rx="4" fill="#223349"/>
+  <rect x="616" y="280" width="150" height="8" rx="4" fill="#223349"/>
+  <text x="616" y="302" font-size="10" fill="#7e93a8">OG preview: title + blurb + cover</text>
+  <rect x="600" y="318" width="232" height="72" rx="8" fill="#121a26" stroke="#223349"/>
+  <text x="616" y="338" font-size="12" fill="#7e93a8">TAGS (PG-2.3 TBD)</text>
+  <rect x="616" y="346" width="44" height="17" rx="8" fill="none" stroke="#2a3c55"/>
+  <text x="638" y="358" font-size="10" fill="#7e93a8" text-anchor="middle">RUST</text>
+  <rect x="668" y="346" width="54" height="17" rx="8" fill="none" stroke="#2a3c55"/>
+  <text x="695" y="358" font-size="10" fill="#7e93a8" text-anchor="middle">REACT</text>
+  <rect x="730" y="346" width="46" height="17" rx="8" fill="none" stroke="#2a3c55"/>
+  <text x="753" y="358" font-size="10" fill="#7e93a8" text-anchor="middle">SQL</text>
+  <rect x="616" y="367" width="34" height="17" rx="8" fill="none" stroke="#2a3c55"/>
+  <text x="633" y="379" font-size="10" fill="#7e93a8" text-anchor="middle">AI</text>
+  <rect x="658" y="367" width="62" height="17" rx="8" fill="none" stroke="#2a3c55"/>
+  <text x="689" y="379" font-size="10" fill="#7e93a8" text-anchor="middle">DEVOPS</text>
+  <rect x="728" y="367" width="46" height="17" rx="8" fill="none" stroke="#2a3c55"/>
+  <text x="751" y="379" font-size="10" fill="#7e93a8" text-anchor="middle">GAMES</text>
+
+  <!-- footer chrome -->
+  <rect x="24" y="414" width="832" height="32" rx="8" fill="#121a26" stroke="#223349"/>
+  <text x="40" y="434" font-size="11" fill="#7e93a8">FOOTER — COPYRIGHT · QUICK LINKS · SOCIAL ICONS</text>
+  <text x="840" y="434" font-size="11" fill="#4a5e75" text-anchor="end">© 2026</text>
+</svg>
