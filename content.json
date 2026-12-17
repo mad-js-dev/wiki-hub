@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-17 19:13 UTC",
+ "generated_at_utc": "2026-12-17 19:14 UTC",
  "platform": {
   "id": "wiki-repo",
   "kind": "platform",
@@ -193,10 +193,6 @@
       {
        "t": "Geology",
        "p": "specs/geology.md"
-      },
-      {
-       "t": "Core Game Design",
-       "p": "specs/game-design.md"
       }
      ]
     }
