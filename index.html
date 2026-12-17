@@ -9,6 +9,10 @@
 </head>
 <body>
 <div id="app">
+  <div id="mobilebar">
+    <button id="rail-toggle" aria-controls="sidebar" aria-expanded="false" aria-label="Toggle navigation rail">☰</button>
+    <div class="mb-title">📓 Wiki Hub</div>
+  </div>
   <aside id="sidebar">
     <header>
       <h1>📓 Wiki Hub</h1>
@@ -20,6 +24,7 @@
   <main id="main">
     <div id="content"></div>
   </main>
+  <div id="rail-backdrop"></div>
 </div>
 <script src="vendor/marked.min.js"></script>
 <script src="app.js"></script>

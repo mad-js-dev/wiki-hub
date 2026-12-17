@@ -121,6 +121,7 @@ function renderDashboard() {
 }
 
 function show() {
+  setRail(false); // any navigation from the drawer closes it
   if (state.nb < 0 || !ALL()[state.nb]) {
     state = { nb: -1, file: 0 };
     history.replaceState(null, "", "#home");
@@ -226,5 +227,16 @@ function highlight(text, q) {
 function escapeHtml(s) {
   return (s || "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 }
+
+/* mobile rail: hidden by default; the topbar icon toggles it (≤820px).
+   Desktop ignores .rail-open — the acting CSS lives inside the media query. */
+const setRail = (open) => {
+  document.body.classList.toggle("rail-open", open);
+  $("#rail-toggle").setAttribute("aria-expanded", open ? "true" : "false");
+};
+$("#rail-toggle").addEventListener("click",
+  () => setRail(!document.body.classList.contains("rail-open")));
+$("#rail-backdrop").addEventListener("click", () => setRail(false));
+document.addEventListener("keydown", (ev) => { if (ev.key === "Escape") setRail(false); });
 
 init();
