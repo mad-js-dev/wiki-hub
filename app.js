@@ -134,10 +134,6 @@ function show() {
   const file = nb.files[Math.max(0, Math.min(state.file, nb.files.length - 1))];
   document.querySelectorAll(".page").forEach((el) =>
     el.classList.toggle("active", +el.dataset.nb === state.nb && +el.dataset.file === state.file));
-  navEl().querySelectorAll(".sublist").forEach((el) => {
-    const ids = (el.dataset.files || "").split(",").map(Number);
-    el.classList.toggle("open", ids.includes(state.file));
-  });
   navEl().querySelectorAll(".nb-block").forEach((el) =>
     el.classList.toggle("collapsed", +el.dataset.nb !== state.nb));
   history.replaceState(null, "", `#p/${nb.id}/${state.file}`);
@@ -200,7 +196,6 @@ function gotoFile(path) {
 }
 
 function filterNav(q) {
-  navEl().querySelectorAll(".sublist").forEach((el) => el.classList.toggle("open", !!q));
   document.querySelectorAll(".nb-block").forEach((blk) => {
     const i = +blk.dataset.nb;
     const items = [...blk.querySelectorAll(".page")];
