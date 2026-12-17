@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-17 23:17 UTC",
+ "generated_at_utc": "2026-12-17 23:34 UTC",
  "platform": {
   "id": "wiki-repo",
   "kind": "platform",
@@ -302,14 +302,67 @@
    ],
    "repo": null,
    "sections": [
-    "overview"
+    "overview",
+    "specs"
    ],
    "files": [
     {
      "path": "README.md",
      "title": "Personal Site",
      "section": "overview",
-     "body": "# Personal Site\n\nBrayser's personal website. Documentation lives in this notebook; the\ncode repo is separate (linked from `hub.json` when it exists).\n\n- Status: planned — started 2026-12-16. Specs and decisions land here as\n  the project's Discord thread produces them.\n"
+     "body": "# Personal Site\n\nBrayser's personal website — one single site concentrating his professional\nidentity online: a digital, high-grade web experience about his CV, with a\nportfolio of sorts and a blog, plus a contact page.\n\nSTATUS: planned — described at kickoff 2026-12-17. Page docs are slots with\nstable IDs (PG-1..PG-5), substance still TBD per page. Stack and\narchitecture not chosen yet.\n\n(user constraint, stands until superseded) Everything concentrates in ONE\nsingle site — the five pages below are its whole surface.\n\n## Description\n\n- A professional identity online, concentrated in one single site.\n- A digital, high-grade web experience about the CV — the site's centerpiece.\n- A portfolio of sorts — showing Brayser's work.\n- A blog with a dual purpose: a devlog AND a LinkedIn hook for use cases\n  or articles.\n- A contact page for reaching Brayser.\n\n## Pages\n\nOne doc per page (stable IDs; content fills in as the thread settles it):\n\n<!-- subs -->\n- PG-1 — [Home](specs/home.md)\n- PG-2 — [Blog](specs/blog.md)\n- PG-3 — [Portfolio](specs/portfolio.md)\n- PG-4 — [CV](specs/cv.md)\n- PG-5 — [Contact](specs/contact.md)\n\n## Docs map\n\n- `specs/` — one doc per page (this stage); feature specs land here later.\n- `architecture/` — stack and structure decisions (empty until tech planning).\n- `decisions/` — ADRs.\n- `runbooks/` — how to run/build/deploy the site (doc added when tooling\n  exists).\n\nDocumentation lives in this notebook; the code repo is separate (linked\nfrom `hub.json` when it exists). Discussion happens in the Discord thread\n(personal-site).\n",
+     "sub": [
+      {
+       "t": "Home",
+       "p": "specs/home.md"
+      },
+      {
+       "t": "Blog",
+       "p": "specs/blog.md"
+      },
+      {
+       "t": "Portfolio",
+       "p": "specs/portfolio.md"
+      },
+      {
+       "t": "CV",
+       "p": "specs/cv.md"
+      },
+      {
+       "t": "Contact",
+       "p": "specs/contact.md"
+      }
+     ]
+    },
+    {
+     "path": "specs/blog.md",
+     "title": "Blog",
+     "section": "specs",
+     "body": "# Blog\n\nSTATUS: planned (PG-2) — dual-purpose blog; description set at kickoff,\nstructure TBD.\n\nBack: [Personal Site overview](../README.md)\n\n## Settled at kickoff (2026-12-17)\n\n- PG-2 [settled] The blog serves two purposes: a devlog AND a LinkedIn\n  hook for use cases or articles.\n- PG-2 [settled] Shares the one single site with the other pages.\n\n## Open points (TBD)\n\n- PG-2.1 [TBD] Post formats: devlog entry vs article / use case.\n- PG-2.2 [TBD] LinkedIn hook mechanism: shared links, cross-posting, OG cards.\n- PG-2.3 [TBD] Categories/tags, post index, RSS.\n"
+    },
+    {
+     "path": "specs/contact.md",
+     "title": "Contact",
+     "section": "specs",
+     "body": "# Contact\n\nSTATUS: planned (PG-5) — contact page; description set at kickoff,\nchannels TBD.\n\nBack: [Personal Site overview](../README.md)\n\n## Settled at kickoff (2026-12-17)\n\n- PG-5 [settled] A contact page where people can reach Brayser, part of\n  the one single site.\n\n## Open points (TBD)\n\n- PG-5.1 [TBD] Channels: email, form, social/professional links.\n- PG-5.2 [TBD] Spam handling and tooling (static mailto vs form service).\n"
+    },
+    {
+     "path": "specs/cv.md",
+     "title": "CV",
+     "section": "specs",
+     "body": "# CV\n\nSTATUS: planned (PG-4) — the CV experience; description set at kickoff,\nformat TBD.\n\nBack: [Personal Site overview](../README.md)\n\n## Settled at kickoff (2026-12-17)\n\n- PG-4 [settled] The site is a digital, high-grade web experience about\n  the CV — this page carries it as the site's centerpiece.\n\n## Open points (TBD)\n\n- PG-4.1 [TBD] Presentation: interactive page vs print-ready (PDF export?).\n- PG-4.2 [TBD] CV sections and data source (markdown? structured data?).\n- PG-4.3 [TBD] Languages and versions of the CV.\n"
+    },
+    {
+     "path": "specs/home.md",
+     "title": "Home",
+     "section": "specs",
+     "body": "# Home\n\nSTATUS: planned (PG-1) — landing page; description set at kickoff, layout\nand content TBD.\n\nBack: [Personal Site overview](../README.md)\n\n## Settled at kickoff (2026-12-17)\n\n- PG-1 [settled] Entry point of the one single site — the first impression\n  of Brayser's professional identity online.\n\n## Open points (TBD)\n\n- PG-1.1 [TBD] Hero content: identity statement, tagline, visual style.\n- PG-1.2 [TBD] Quick navigation into Blog / Portfolio / CV / Contact.\n- PG-1.3 [TBD] Site language(s) (EN/ES?).\n"
+    },
+    {
+     "path": "specs/portfolio.md",
+     "title": "Portfolio",
+     "section": "specs",
+     "body": "# Portfolio\n\nSTATUS: planned (PG-3) — project showcase; description set at kickoff,\nselection and format TBD.\n\nBack: [Personal Site overview](../README.md)\n\n## Settled at kickoff (2026-12-17)\n\n- PG-3 [settled] \"A portfolio of sorts\" — a showcase of Brayser's work\n  inside the one single site.\n\n## Open points (TBD)\n\n- PG-3.1 [TBD] Which projects enter, and curation rules.\n- PG-3.2 [TBD] Per-project format: media, write-ups, live links.\n- PG-3.3 [P] Tie-in with the blog: devlog posts cross-link portfolio items.\n"
     }
    ]
   },
