@@ -1,33 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 420" font-family="Segoe UI, Arial, sans-serif">
-  <rect x="1" y="1" width="878" height="418" rx="12" fill="#0b0f16" stroke="#223349" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" font-family="Segoe UI, Arial, sans-serif">
+  <rect x="1" y="1" width="898" height="438" rx="12" fill="#0b0f16" stroke="#223349" stroke-width="2"/>
   <text x="34" y="38" fill="#cfe6f5" font-size="17" font-weight="bold">Excavation = editing curves (plan view)</text>
 
   <!-- before -->
-  <rect x="30" y="64" width="390" height="250" rx="8" fill="#121a26" stroke="#223349"/>
-  <text x="225" y="92" fill="#7e93a8" font-size="14" text-anchor="middle">BEFORE</text>
-  <ellipse cx="225" cy="196" rx="140" ry="82" fill="none" stroke="#46e6ff" stroke-opacity="0.22" stroke-width="7"/>
-  <ellipse cx="225" cy="196" rx="140" ry="82" fill="none" stroke="#46e6ff" stroke-width="2.5"/>
-  <ellipse cx="222" cy="190" rx="92" ry="54" fill="none" stroke="#46e6ff" stroke-width="2.5"/>
-  <ellipse cx="218" cy="184" rx="48" ry="28" fill="none" stroke="#46e6ff" stroke-width="2.5"/>
-  <text x="300" y="112" fill="#7e93a8" font-size="13">level 1</text>
-  <text x="288" y="150" fill="#7e93a8" font-size="13">level 2</text>
-  <text x="252" y="182" fill="#7e93a8" font-size="13">3</text>
+  <rect x="30" y="58" width="390" height="252" rx="8" fill="#121a26" stroke="#223349"/>
+  <text x="225" y="86" fill="#7e93a8" font-size="14" text-anchor="middle">BEFORE</text>
+  <g fill="none">
+    <ellipse cx="225" cy="192" rx="148" ry="88" stroke="#46e6ff" stroke-opacity="0.2" stroke-width="6" transform="rotate(-6 225 192)"/>
+    <ellipse cx="225" cy="192" rx="148" ry="88" stroke="#46e6ff" stroke-width="2.5" transform="rotate(-6 225 192)"/>
+    <ellipse cx="221" cy="188" rx="112" ry="66" stroke="#46e6ff" stroke-width="2.5" transform="rotate(-9 221 188)"/>
+    <ellipse cx="217" cy="186" rx="80" ry="46" stroke="#46e6ff" stroke-width="2.5" transform="rotate(-12 217 186)"/>
+    <ellipse cx="214" cy="184" rx="52" ry="29" stroke="#46e6ff" stroke-width="2.5" transform="rotate(-15 214 184)"/>
+  </g>
+  <text x="316" y="106" fill="#7e93a8" font-size="13">level 1</text>
+  <text x="296" y="140" fill="#7e93a8" font-size="13">level 2</text>
+  <text x="272" y="168" fill="#7e93a8" font-size="13">3</text>
+  <text x="248" y="192" fill="#7e93a8" font-size="13">4</text>
 
   <!-- after -->
-  <rect x="460" y="64" width="390" height="250" rx="8" fill="#121a26" stroke="#223349"/>
-  <text x="655" y="92" fill="#7e93a8" font-size="14" text-anchor="middle">AFTER — dug 1 m</text>
-  <ellipse cx="655" cy="196" rx="140" ry="82" fill="none" stroke="#46e6ff" stroke-opacity="0.22" stroke-width="7"/>
-  <ellipse cx="655" cy="196" rx="140" ry="82" fill="none" stroke="#46e6ff" stroke-width="2.5"/>
-  <ellipse cx="652" cy="190" rx="92" ry="54" fill="none" stroke="#46e6ff" stroke-width="2.5"/>
-  <ellipse cx="648" cy="184" rx="48" ry="28" fill="none" stroke="#ff9f43" stroke-opacity="0.22" stroke-width="7"/>
-  <ellipse cx="648" cy="184" rx="34" ry="19" fill="none" stroke="#ff9f43" stroke-width="2.5"/>
-  <text x="730" y="112" fill="#7e93a8" font-size="13">level 1</text>
-  <text x="598" y="184" fill="#ff9f43" font-size="13">new loop · level 0</text>
+  <rect x="460" y="58" width="390" height="252" rx="8" fill="#121a26" stroke="#223349"/>
+  <text x="655" y="86" fill="#7e93a8" font-size="14" text-anchor="middle">AFTER — dug 2 m + tunnel entry</text>
+  <g fill="none">
+    <ellipse cx="655" cy="192" rx="148" ry="88" stroke="#46e6ff" stroke-opacity="0.2" stroke-width="6" transform="rotate(-6 655 192)"/>
+    <ellipse cx="655" cy="192" rx="148" ry="88" stroke="#46e6ff" stroke-width="2.5" transform="rotate(-6 655 192)"/>
+    <ellipse cx="651" cy="188" rx="112" ry="66" stroke="#46e6ff" stroke-width="2.5" transform="rotate(-9 651 188)"/>
+    <ellipse cx="647" cy="186" rx="80" ry="46" stroke="#46e6ff" stroke-width="2.5" transform="rotate(-12 647 186)"/>
+    <ellipse cx="644" cy="184" rx="52" ry="29" stroke="#46e6ff" stroke-width="2.5" transform="rotate(-15 644 184)"/>
+    <ellipse cx="640" cy="182" rx="34" ry="19" stroke="#ff9f43" stroke-width="2.5"/>
+    <ellipse cx="637" cy="180" rx="19" ry="11" stroke="#ffd166" stroke-width="2.5" stroke-dasharray="4 3"/>
+  </g>
+  <path d="M 462 130 C 540 150, 600 118, 680 138 S 780 158, 848 142" fill="none" stroke="#ff5ad1" stroke-width="2.5"/>
+  <path d="M 462 116 C 540 136, 600 104, 680 124 S 780 144, 848 128" fill="none" stroke="#ff5ad1" stroke-width="2.5"/>
+  <text x="712" y="106" fill="#ff5ad1" font-size="13">tunnel pair · level 3</text>
+  <text x="560" y="172" fill="#ff9f43" font-size="13">new loop · level 0</text>
+  <text x="592" y="262" fill="#ffd166" font-size="13">−1</text>
 
-  <text x="225" y="348" fill="#cfe6f5" font-size="15" font-weight="bold" text-anchor="middle">digging a pit</text>
-  <text x="225" y="370" fill="#7e93a8" font-size="14" text-anchor="middle">= insert a closed loop one level lower</text>
-  <text x="655" y="348" fill="#cfe6f5" font-size="15" font-weight="bold" text-anchor="middle">tunnel entry</text>
-  <text x="655" y="370" fill="#7e93a8" font-size="14" text-anchor="middle">= an open curve pair</text>
+  <text x="225" y="344" fill="#cfe6f5" font-size="15" font-weight="bold" text-anchor="middle">digging a pit</text>
+  <text x="225" y="366" fill="#7e93a8" font-size="14" text-anchor="middle">= add one closed loop per metre dug (1 m steps)</text>
+  <text x="655" y="344" fill="#cfe6f5" font-size="15" font-weight="bold" text-anchor="middle">tunnel entry</text>
+  <text x="655" y="366" fill="#7e93a8" font-size="14" text-anchor="middle">= an open curve pair cutting through</text>
 
-  <text x="34" y="400" fill="#7e93a8" font-size="13">excavation edits land as direct curve rewrites · 1 m steps this phase · server-authoritative, per-region locked (multiplayer day 0)</text>
+  <text x="34" y="404" fill="#7e93a8" font-size="13">excavation edits land as direct curve rewrites · server-authoritative with per-region locking (multiplayer day 0) · mining hooks into Resource Harvesting</text>
 </svg>

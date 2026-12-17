@@ -1,40 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 480" font-family="Segoe UI, Arial, sans-serif">
-  <rect x="1" y="1" width="878" height="478" rx="12" fill="#0b0f16" stroke="#223349" stroke-width="2"/>
-  <text x="34" y="38" fill="#cfe6f5" font-size="17" font-weight="bold">Altitude levels vs sea level (integer indexing)</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" font-family="Segoe UI, Arial, sans-serif">
+  <rect x="1" y="1" width="898" height="478" rx="12" fill="#0b0f16" stroke="#223349" stroke-width="2"/>
+  <text x="34" y="38" fill="#cfe6f5" font-size="17" font-weight="bold">Altitude indexing — each curve stores one integer level vs sea level</text>
 
-  <!-- level lines -->
   <g stroke="#223349" stroke-width="1.5" stroke-dasharray="6 6">
-    <line x1="60" y1="162" x2="818" y2="162"/>
-    <line x1="60" y1="208" x2="818" y2="208"/>
-    <line x1="60" y1="254" x2="818" y2="254"/>
-    <line x1="60" y1="346" x2="818" y2="346"/>
-    <line x1="60" y1="392" x2="818" y2="392"/>
+    <line x1="60" y1="124" x2="838" y2="124"/>
+    <line x1="60" y1="168" x2="838" y2="168"/>
+    <line x1="60" y1="212" x2="838" y2="212"/>
+    <line x1="60" y1="256" x2="838" y2="256"/>
+    <line x1="60" y1="344" x2="838" y2="344"/>
+    <line x1="60" y1="388" x2="838" y2="388"/>
+    <line x1="60" y1="432" x2="838" y2="432"/>
   </g>
-  <line x1="60" y1="300" x2="818" y2="300" stroke="#46e6ff" stroke-width="2" stroke-dasharray="10 6"/>
-  <text x="824" y="304" fill="#46e6ff" font-size="14">level 0 — sea level</text>
-  <text x="824" y="166" fill="#7e93a8" font-size="13">level 3 · +3 m</text>
-  <text x="824" y="212" fill="#7e93a8" font-size="13">level 2 · +2 m</text>
-  <text x="824" y="258" fill="#7e93a8" font-size="13">level 1 · +1 m</text>
-  <text x="824" y="350" fill="#7e93a8" font-size="13">level −1 · −1 m</text>
-  <text x="824" y="396" fill="#7e93a8" font-size="13">level −2 · −2 m</text>
+  <line x1="60" y1="300" x2="838" y2="300" stroke="#46e6ff" stroke-width="2" stroke-dasharray="10 6"/>
+  <text x="844" y="304" fill="#46e6ff" font-size="14">level 0 · sea</text>
+  <text x="844" y="128" fill="#7e93a8" font-size="13">level 4 · +4 m</text>
+  <text x="844" y="172" fill="#7e93a8" font-size="13">level 3 · +3 m</text>
+  <text x="844" y="216" fill="#7e93a8" font-size="13">level 2 · +2 m</text>
+  <text x="844" y="260" fill="#7e93a8" font-size="13">level 1 · +1 m</text>
+  <text x="844" y="348" fill="#7e93a8" font-size="13">level −1 · −1 m</text>
+  <text x="844" y="392" fill="#7e93a8" font-size="13">level −2 · −2 m</text>
+  <text x="844" y="436" fill="#7e93a8" font-size="13">level −3 · −3 m</text>
 
-  <!-- terrain profile -->
-  <polyline points="60,360 160,330 260,275 360,240 460,270 560,215 660,330 760,300 820,360" fill="none" stroke="#5b7ba0" stroke-width="3"/>
+  <rect x="60" y="256" width="778" height="44" fill="#46e6ff" fill-opacity="0.05"/>
+  <rect x="60" y="300" width="778" height="44" fill="#223349" fill-opacity="0.3"/>
+  <text x="70" y="284" fill="#5b7ba0" font-size="13">each band = exactly 1 m</text>
 
-  <!-- crossing dots -->
+  <polyline points="60,400 100,370 140,346 170,330 200,296 235,262 270,240 310,165 340,220 360,250 390,258 420,236 455,238 500,205 540,246 570,292 600,330 640,352 680,318 710,286 745,300 780,352 838,400" fill="none" stroke="#5b7ba0" stroke-width="3"/>
+
   <g fill="#ff9f43">
-    <circle cx="110" cy="346" r="6"/>
-    <circle cx="300" cy="254" r="6"/>
-    <circle cx="500" cy="208" r="6"/>
-    <circle cx="612" cy="300" r="6"/>
-    <circle cx="716" cy="346" r="6"/>
+    <circle cx="137" cy="344" r="6"/>
+    <circle cx="185" cy="300" r="6"/>
+    <circle cx="228" cy="256" r="6"/>
+    <circle cx="304" cy="168" r="6"/>
+    <circle cx="341" cy="212" r="6"/>
+    <circle cx="487" cy="212" r="6"/>
+    <circle cx="574" cy="300" r="6"/>
+    <circle cx="667" cy="344" r="6"/>
+    <circle cx="821" cy="388" r="6"/>
   </g>
-  <text x="96" y="336" fill="#ff9f43" font-size="14">curve here</text>
-  <text x="266" y="238" fill="#ff9f43" font-size="14">curve here</text>
+  <text x="96" y="336" fill="#ff9f43" font-size="13">curve points live where terrain crosses a level (plan view)</text>
+  <text x="440" y="196" fill="#ff9f43" font-size="13">crossing</text>
 
-  <!-- band shading between level 0 and 1 -->
-  <rect x="60" y="254" width="758" height="46" fill="#46e6ff" fill-opacity="0.05"/>
-  <text x="70" y="285" fill="#5b7ba0" font-size="13">this band = 1 m thick</text>
-
-  <text x="34" y="446" fill="#7e93a8" font-size="13">1 m per level (integer); ¼ m subunits deferred to phase 2 — dots mark crossings: that's where curve data exists</text>
+  <text x="34" y="462" fill="#7e93a8" font-size="13">1 m per level this phase (¼ m subunits deferred) · dots mark where curve data exists — flat ground costs nothing</text>
 </svg>
