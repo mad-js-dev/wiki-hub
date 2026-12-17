@@ -47,7 +47,16 @@ function sectionBlock(nb, i) {
       sec = f.section;
       html += `<div class="sec-header">${escapeHtml(prettySec(sec))}</div>`;
     }
-    html += `<a class="page" data-nb="${i}" data-file="${j}" href="#p/${escapeHtml(nb.id)}/${j}">${escapeHtml(f.title)}</a>`;
+    let subsHtml = "", fileIds = [j];
+    (f.sub || []).forEach((s) => {
+      const si = nb.files.findIndex((x) => x.path === s.p || x.path.endsWith("/" + s.p));
+      if (si >= 0) {
+        fileIds.push(si);
+        subsHtml += `<a class="page sub" data-nb="${i}" data-file="${si}" href="#p/${escapeHtml(nb.id)}/${si}">↳ ${escapeHtml(s.t)}</a>`;
+      }
+    });
+    html += `<a class="page" data-nb="${i}" data-file="${j}" href="#p/${escapeHtml(nb.id)}/${j}">${escapeHtml(f.title)}</a>` +
+      (subsHtml ? `<div class="sublist" data-parent="${j}" data-files="${fileIds.join(",")}">${subsHtml}</div>` : "");
   });
   return html + "</div>";
 }
@@ -101,6 +110,10 @@ function show() {
   const file = nb.files[Math.max(0, Math.min(state.file, nb.files.length - 1))];
   document.querySelectorAll(".page").forEach((el) =>
     el.classList.toggle("active", +el.dataset.nb === state.nb && +el.dataset.file === state.file));
+  navEl().querySelectorAll(".sublist").forEach((el) => {
+    const ids = (el.dataset.files || "").split(",").map(Number);
+    el.classList.toggle("open", ids.includes(state.file));
+  });
   navEl().querySelectorAll(".nb-block").forEach((el) =>
     el.classList.toggle("collapsed", +el.dataset.nb !== state.nb));
   history.replaceState(null, "", `#p/${nb.id}/${state.file}`);
@@ -163,6 +176,7 @@ function gotoFile(path) {
 }
 
 function filterNav(q) {
+  navEl().querySelectorAll(".sublist").forEach((el) => el.classList.remove("open"));
   document.querySelectorAll(".nb-block").forEach((blk) => {
     const i = +blk.dataset.nb;
     const items = [...blk.querySelectorAll(".page")];
