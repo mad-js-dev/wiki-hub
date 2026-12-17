@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-17 20:24 UTC",
+ "generated_at_utc": "2026-12-17 20:43 UTC",
  "platform": {
   "id": "wiki-repo",
   "kind": "platform",
@@ -232,7 +232,7 @@
    "id": "pantry-app",
    "kind": "project",
    "name": "Pantry App",
-   "description": "Pantry and grocery list management app (React).",
+   "description": "Pantry and grocery list management app (React). Product specs drafted; tech planning next.",
    "status": "wip",
    "tags": [
     "react",
@@ -242,14 +242,52 @@
    ],
    "repo": null,
    "sections": [
-    "overview"
+    "overview",
+    "decisions",
+    "specs"
    ],
    "files": [
     {
      "path": "README.md",
      "title": "Pantry App",
      "section": "overview",
-     "body": "# Pantry App\n\nPantry and grocery list management app (React).\n\n- Status: wip — notebook just scaffolded (2026-12-17); specs and decisions land\n  here as they are written up from the project's Discord thread\n  (thread: `#hermes-aws-node/pantry-app`).\n- Folders: `architecture/`, `specs/`, `decisions/`, `runbooks/` (scaffold\n  placeholders for now; add each folder's `.gitkeep` placeholder removal\n  as real docs land).\n"
+     "body": "# Pantry App\n\nPantry and grocery list management app (React).\n\n- Status: wip — product spec set drafted 2026-12-17 from the project's\n  Discord thread (thread: `#hermes-aws-node/pantry-app`), pending scope\n  confirmation via the open-questions list; tech planning starts once\n  that list settles. Start at `specs/00-spec-index.md`.\n- Folders: `specs/` (product docs, active), `architecture/` (tech\n  planning output, empty), `decisions/` (ADR-0001 landed), `runbooks/`\n  (empty).\n"
+    },
+    {
+     "path": "decisions/0001-react-ui-framework.md",
+     "title": "ADR-0001: React as the UI framework",
+     "section": "decisions",
+     "body": "# ADR-0001: React as the UI framework\n\nSTATUS: settled — kickoff decision 2026-12-17 (project kickoff message\nin `#hermes-aws-node`); no competing proposal raised since.\n\n## Context\n\nThe pantry/grocery app was kicked off alongside two sibling projects,\n`kanban-panel` and `storybook-components`, whose shared model assumes\nReact UI primitives. The first choice that tech planning needs in place\nis the UI framework.\n\n## Decision\n\nReact is the UI framework for the pantry app. UI primitives are expected\nto be developed in and reused from `storybook-components` (ownership\nrules are open: OQ-7 in `specs/04-open-questions.md`).\n\n## Consequences\n\n- Tech planning picks React ecosystem specifics (bundler, state\n  management, styling) without revisiting the framework itself.\n- `storybook-components` is the primary source of UI atoms; anything the\n  pantry app needs that is generic belongs up there (OQ-7).\n- Alternatives (Svelte, Vue, plain DOM) are rejected for this app; the\n  only way to change this is a superseding ADR that links back here.\n"
+    },
+    {
+     "path": "specs/00-spec-index.md",
+     "title": "Spec Index",
+     "section": "specs",
+     "body": "# Spec Index\n\nSTATUS: draft 2026-12-17 — product spec set proposed from the pantry-app\nkickoff; every page below is a proposal awaiting thread confirmation.\nThe only settled choice so far is ADR-0001 (React). Tech planning starts\nafter the [Open Questions](04-open-questions.md) list settles.\n\n| Doc | What it answers | State |\n| --- | --- | --- |\n| [Product Overview](01-product-overview.md) | What this app is, for whom, and what it is not | draft |\n| [Features](02-features.md) | What it must do — proposed inventory with stable IDs | draft |\n| [Domain Glossary](03-domain-glossary.md) | The nouns: entities, item lifecycle, states | draft |\n| [Open Questions](04-open-questions.md) | What must be settled before tech planning | open |\n\nConvention: **[P] = proposed** (my reading of the kickoff intent, needs\nthread confirmation), **[TBD] = undecided open point**, nothing is\nsettled until it is confirmed in-thread or recorded in an ADR.\n\nBack: [README](../README.md)\n"
+    },
+    {
+     "path": "specs/01-product-overview.md",
+     "title": "Product Overview",
+     "section": "specs",
+     "body": "# Product Overview\n\nSTATUS: draft 2026-12-17 — proposed; gated on open points OQ-1..OQ-8\n(see [Open Questions](04-open-questions.md)).\n\n## Vision\n\n**[P] A small, fast app that does two jobs well:**\n\n1. **Pantry** — know what food you have at home, where it is, and when\n   it goes bad.\n2. **Grocery list** — plan what to buy, and land purchases back into the\n   pantry with a minimum of taps.\n\nOne data flow ties the jobs together: stock runs low or runs out → the\nitem lands on the grocery list → shopping happens → checked-off items\nmove into the pantry with fresh dates. The grocery list is not a separate\nworld; it is the pantry's supply line.\n\n## Who it is for\n\n**[P]** A single household with one or a few users sharing one pantry\n(actual user model is OQ-3). Optimized for mobile-first use while\nstanding in a kitchen or an aisle; fast item entry beats rich item\nprofiles.\n\n- Primary user: a household member maintaining stock and lists.\n- **[P]** No role system in v1: everyone with access can do everything.\n\n## What it is not (v1 non-goals)\n\n**[P]** — all deferred until the core loop is confirmed working:\n\n- Recipe management and meal planning (OQ-6)\n- Budget / price tracking, store comparison\n- Nutrition tracking of any kind\n- Auto-replenishment subscriptions, smart-home integrations\n- Import/export beyond whatever backup the data model forces\n\n## What success looks like\n\n**[P]** Success criteria — candidates to be turned into acceptance tests\nduring tech planning:\n\n1. Adding a pantry item takes under ~10 seconds.\n2. From \"noticed I'm out of X\" to \"X is on the list\" in under ~5 seconds.\n3. After a shop, one pass over the list moves every purchased item into\n   the pantry with quantity and freshness dates.\n4. The pantry view answers \"do we have X and is it still good?\" without\n   scrolling through everything.\n\n## Where tech planning plugs in\n\nThese product docs fix WHAT; [Open Questions](04-open-questions.md)\nlists the product-level decisions still pending. Tech planning owns HOW:\nstack beyond React, storage (local-first vs server), sync model,\nPWA/offline, data model. Known constraints: UI is React (ADR-0001), and\nUI primitives are expected to come from the `storybook-components`\nproject (ownership is OQ-7).\n\nBack: [Spec Index](00-spec-index.md)\n"
+    },
+    {
+     "path": "specs/02-features.md",
+     "title": "Features",
+     "section": "specs",
+     "body": "# Features\n\nSTATUS: draft 2026-12-17 — proposed feature inventory. Every feature is\n**[P]** until confirmed in-thread; the MVP cut is what OQ-1 settles.\nIDs are stable: confirmed features keep their number even if priorities\nmove, and new rows never renumber the rest.\n\n## Core loop (MVP candidates) — all [P]\n\n| ID | Feature | Notes |\n| --- | --- | --- |\n| FR-1 | Pantry inventory | Add/edit/remove items with quantity, unit, category, storage location |\n| FR-2 | Item freshness | Expiry / best-before date per item; pantry view flags expiring-soon and expired items |\n| FR-3 | Grocery list | Plain list, add/edit/remove, check off while shopping |\n| FR-4 | Purchase landing | Checked-off list items become pantry items (merge duplicates, fresh dates) |\n| FR-5 | Quick add | Re-add from \"bought before\" history with remembered category/unit defaults |\n| FR-6 | Search / filter | Find items by name, category, location, freshness state |\n\n## Deferred candidates — [P·later], none settled\n\n| ID | Feature | Notes |\n| --- | --- | --- |\n| FR-7 | Low-stock suggestions | Auto-draft the grocery list from stock levels |\n| FR-8 | Barcode scan | Fast entry; only works for packaged goods (OQ-4) |\n| FR-9 | Multi-store trips | Group the list by store or aisle section |\n| FR-10 | Recipes + meal planning | Would consume pantry stock and emit list lines (OQ-6) |\n| FR-11 | Sharing / household accounts | Only if OQ-3 answers \"shared with accounts\" |\n| FR-12 | Statistics | Waste avoided, spend patterns |\n\n## Shape notes that touch the feature design\n\n- Whether the pantry view stays a list/grid or becomes board-like\n  (kanban columns per storage area) intersects the `kanban-panel`\n  relationship — OQ-7.\n- Barcode scanning changes the entry UX significantly — OQ-4.\n\nBack: [Spec Index](00-spec-index.md)\n"
+    },
+    {
+     "path": "specs/03-domain-glossary.md",
+     "title": "Domain Glossary",
+     "section": "specs",
+     "body": "# Domain Glossary\n\nSTATUS: draft 2026-12-17 — proposed vocabulary. [P] = proposed\ndefinition; [TBD] = entity whose inclusion is an open question. IDs are\nstable: definitions get refined in place, never renumbered.\n\n## Entities — [P] unless marked otherwise\n\n| ID | Entity | Definition |\n| --- | --- | --- |\n| EN-1 | Pantry Item | One kind of food kept at home, with current quantity, unit and storage location; carries freshness dates. Distinct from the catalog: merging duplicates is an operation, not a data state |\n| EN-2 | Grocery List Item | A request to buy some kind of food; may carry a target quantity, checked off during shopping |\n| EN-3 | Catalog Entry | [TBD] Shared profile that a pantry item or list item can refer to: canonical name, category, default unit, default shelf life. Value depends on OQ-8 |\n| EN-4 | Category | Grouping for browsing (e.g. produce, dairy). [TBD] fixed set vs user-created (OQ-5) |\n| EN-5 | Storage Location | Where in the home an item sits (e.g. fridge, freezer, cupboard) |\n| EN-6 | Unit | Countable or measurable unit for a quantity (g, ml, pcs, pack…) |\n| EN-7 | Shopping Trip | [TBD] Whether a \"trip\" is recorded as an entity (history, receipt-like landing) or purchases are just state changes on list items (OQ-8) |\n| EN-8 | Recipe | [TBD] Likely later-phase; see OQ-6 |\n\n## Item lifecycle — [P]\n\n```\nGrocery List Item ──check off──> purchased ──confirm/land──> Pantry Item\n      ▲                                                         │\n      └── ran out / running low: re-add to list (manual in v1) ─┘\n```\n\nPantry item states **[P]**:\n\n- Stock states: `in stock` → `low` → `out`. How `low` is decided\n  (user-marked vs quantity-based) and whether zero-quantity items linger\n  are open — folded into OQ-5.\n- Freshness overlay: `fresh` / `expiring soon` / `expired` — derived\n  from dates at read time, not stored as a separate state.\n\n## Sibling-project relationships\n\n- The states above are exactly what kanban columns would hold IF the\n  grocery-list / pantry workflow wanted a drag-and-drop board — that is\n  the `kanban-panel` reuse question (OQ-7).\n- UI atoms (inputs, list rows, chips, dialogs) are expected to be\n  developed in `storybook-components` — also OQ-7.\n\nBack: [Spec Index](00-spec-index.md)\n"
+    },
+    {
+     "path": "specs/04-open-questions.md",
+     "title": "Open Questions",
+     "section": "specs",
+     "body": "# Open Questions\n\nSTATUS: open 2026-12-17 — this list gates tech planning. Answer any\nsubset inline in the thread; answered items move to \"Settled\" with the\ndate, and settled project-wide choices land as ADRs in `decisions/`.\n\nCurrently open: OQ-1..OQ-8 (8).\n\n## Open\n\n1. **OQ-1 MVP cut** — Is the MVP exactly FR-1..FR-6, and nothing else?\n2. **OQ-2 Platform shape** — Browser-only PWA (installs to a phone home\n   screen), versus also a native-mobile ambition? Product-level because\n   it decides how much offline use matters.\n3. **OQ-3 Users** — You alone, or a shared household? If shared: one\n   shared list without accounts, or per-user accounts?\n4. **OQ-4 Barcode scan** — MVP or later? Shapes the entry UX.\n5. **OQ-5 Categories + stock mechanics** — Fixed category set or\n   user-created? How `low` is decided? Do `out` items linger or vanish?\n6. **OQ-6 Recipes** — In scope at all for v1?\n7. **OQ-7 Sibling reuse** — Take UI primitives from\n   `storybook-components`? (Ownership rules live in that project's\n   thread.) And does the pantry/list workflow want the `kanban-panel`\n   board component, or plain lists?\n8. **OQ-8 Data depth** — Keep shopping-trip history and shared catalog\n   entries (EN-3/EN-7), or is a bare list+pantry model enough for v1?\n\n## Settled (1)\n\n- React is the UI framework — kickoff decision 2026-12-17, recorded as\n  [ADR-0001](../decisions/0001-react-ui-framework.md).\n\nBack: [Spec Index](00-spec-index.md)\n"
     }
    ]
   },
