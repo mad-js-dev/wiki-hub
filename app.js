@@ -41,22 +41,46 @@ function sectionBlock(nb, i) {
     `<div class="nb-title" data-goto="${i}">${nb.kind === "platform" ? "⚙" : "📁"} ${escapeHtml(nb.name)}` +
     `<span class="chip chip-${nb.status}">${escapeHtml(nb.status)}</span></div>` +
     `<div class="nb-desc">${escapeHtml(nb.description || "")}</div>`;
+  // absorbed map: sub targets are removed from the flat list and nested
+  // under their parent (recursively) — specs/hub-ia-v2.md "Rail sublists"
+  const childMap = {}, desc = {};
+  const collect = (k) => {
+    if (desc[k]) return desc[k];
+    const set = new Set();
+    desc[k] = set;
+    Object.entries(childMap).filter(([, p]) => +p === k).forEach(([c]) => {
+      set.add(+c);
+      collect(+c).forEach((x) => set.add(x));
+    });
+    return set;
+  };
+  nb.files.forEach((f, j) => (f.sub || []).forEach((s) => {
+    const si = nb.files.findIndex((x) => x.path === s.p || x.path.endsWith("/" + s.p));
+    if (si >= 0 && !(si in childMap)) childMap[si] = j;
+  }));
+  nb.files.forEach((f, j) => collect(j));
+  const siOf = (p) => nb.files.findIndex((x) => x.path === p || x.path.endsWith("/" + p));
+  const renderEntry = (j, depth) => {
+    const f = nb.files[j];
+    const pad = depth ? ` style="padding-left:${24 + depth * 18}px"` : "";
+    let h = `<a class="page${depth ? " sub" : ""}" data-nb="${i}" data-file="${j}" href="#p/${escapeHtml(nb.id)}/${j}"${pad}>${escapeHtml(f.title)}</a>`;
+    const subs = (f.sub || []).map((s) => siOf(s.p)).filter((x) => x >= 0);
+    if (subs.length) {
+      const all = [j, ...[...(desc[j] || [])]];
+      h += `<div class="sublist" data-parent="${j}" data-files="${all.join(",")}">`;
+      subs.forEach((si) => { h += renderEntry(si, depth + 1); });
+      h += `</div>`;
+    }
+    return h;
+  };
   let sec = null;
   nb.files.forEach((f, j) => {
     if (f.section !== sec) {
       sec = f.section;
       html += `<div class="sec-header">${escapeHtml(prettySec(sec))}</div>`;
     }
-    let subsHtml = "", fileIds = [j];
-    (f.sub || []).forEach((s) => {
-      const si = nb.files.findIndex((x) => x.path === s.p || x.path.endsWith("/" + s.p));
-      if (si >= 0) {
-        fileIds.push(si);
-        subsHtml += `<a class="page sub" data-nb="${i}" data-file="${si}" href="#p/${escapeHtml(nb.id)}/${si}">↳ ${escapeHtml(s.t)}</a>`;
-      }
-    });
-    html += `<a class="page" data-nb="${i}" data-file="${j}" href="#p/${escapeHtml(nb.id)}/${j}">${escapeHtml(f.title)}</a>` +
-      (subsHtml ? `<div class="sublist" data-parent="${j}" data-files="${fileIds.join(",")}">${subsHtml}</div>` : "");
+    if (j in childMap) return; // absorbed under its parent's sublist
+    html += renderEntry(j, 0);
   });
   return html + "</div>";
 }
@@ -176,7 +200,7 @@ function gotoFile(path) {
 }
 
 function filterNav(q) {
-  navEl().querySelectorAll(".sublist").forEach((el) => el.classList.remove("open"));
+  navEl().querySelectorAll(".sublist").forEach((el) => el.classList.toggle("open", !!q));
   document.querySelectorAll(".nb-block").forEach((blk) => {
     const i = +blk.dataset.nb;
     const items = [...blk.querySelectorAll(".page")];

@@ -26,7 +26,7 @@ body { background: var(--bg); color: var(--text); font: 15px/1.65 -apple-system,
 .nb-block.collapsed .page, .nb-block.collapsed .sec-header, .nb-block.collapsed .sublist { display: none; }
 #nav .sublist { display: none; }
 #nav .sublist.open { display: block; }
-#nav a.page.sub { padding-left: 42px; font-size: 12.5px; }
+#nav a.page.sub { font-size: 12.5px; }
 .nb-title { display: flex; align-items: center; gap: 8px; padding: 10px 10px 4px; cursor: pointer;
   font-weight: 700; color: var(--text); border-radius: 7px; }
 .nb-title:hover { background: var(--panel2); }
