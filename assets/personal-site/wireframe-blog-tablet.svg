@@ -14,11 +14,11 @@
   <circle cx="30" cy="96" r="3" fill="#ff9f43"/>
   <text x="40" y="100" font-size="9" fill="#7e93a8">NAV KEPT</text>
   <circle cx="30" cy="114" r="3" fill="#ff9f43"/>
-  <text x="40" y="118" font-size="9" fill="#7e93a8">STREAM + SIDEBAR</text>
+  <text x="40" y="118" font-size="9" fill="#7e93a8">STREAM+SID</text>
   <circle cx="30" cy="132" r="3" fill="#ff9f43"/>
-  <text x="40" y="136" font-size="9" fill="#7e93a8">300 / 284 PX</text>
+  <text x="40" y="136" font-size="9" fill="#7e93a8">300/284</text>
   <circle cx="30" cy="150" r="3" fill="#ff9f43"/>
-  <text x="40" y="154" font-size="9" fill="#7e93a8">SAME CHROME</text>
+  <text x="40" y="154" font-size="9" fill="#7e93a8">CHROME</text>
   <rect x="788" y="90" width="10" height="10" fill="#ff9f43" fill-opacity="0.2" stroke="#ff9f43"/>
   <text x="788" y="118" font-size="9" fill="#7e93a8">ACTIVE =</text>
   <text x="788" y="132" font-size="9" fill="#ff9f43">BLOG</text>

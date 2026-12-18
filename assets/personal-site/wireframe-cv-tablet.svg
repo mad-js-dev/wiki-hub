@@ -14,11 +14,11 @@
   <circle cx="30" cy="96" r="3" fill="#7bff7b"/>
   <text x="40" y="100" font-size="9" fill="#7e93a8">NAV KEPT</text>
   <circle cx="30" cy="114" r="3" fill="#7bff7b"/>
-  <text x="40" y="118" font-size="9" fill="#7e93a8">TWO COLS KEPT</text>
+  <text x="40" y="118" font-size="9" fill="#7e93a8">2 COLS</text>
   <circle cx="30" cy="132" r="3" fill="#7bff7b"/>
-  <text x="40" y="136" font-size="9" fill="#7e93a8">NARROW RAIL</text>
+  <text x="40" y="136" font-size="9" fill="#7e93a8">RAIL</text>
   <circle cx="30" cy="150" r="3" fill="#7bff7b"/>
-  <text x="40" y="154" font-size="9" fill="#7e93a8">SAME CHROME</text>
+  <text x="40" y="154" font-size="9" fill="#7e93a8">CHROME</text>
   <rect x="788" y="90" width="10" height="10" fill="#7bff7b" fill-opacity="0.2" stroke="#7bff7b"/>
   <text x="788" y="118" font-size="9" fill="#7e93a8">ACTIVE =</text>
   <text x="788" y="132" font-size="9" fill="#7bff7b">CV</text>
