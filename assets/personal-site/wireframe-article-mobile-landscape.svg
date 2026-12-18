@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 470" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <pattern id="g" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M60 0H0V60" fill="none" stroke="#1b2939" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect x="6" y="6" width="868" height="458" rx="12" fill="#0b0f16"/>
+  <rect x="6" y="6" width="868" height="458" rx="12" fill="url(#g)" opacity="0.5"/>
+  <rect x="6" y="6" width="868" height="458" rx="12" fill="none" stroke="#223349" stroke-width="2.5"/>
+  <text x="24" y="32" font-size="13" fill="#7e93a8">PG-2 · ARTICLE PAGE — MOBILE LANDSCAPE WIREFRAME v1 (PROPOSAL)</text>
+
+  <rect x="24" y="46" width="372" height="398" rx="8" fill="#121a26" stroke="#223349"/>
+  <text x="40" y="78" font-size="13" fill="#cfe6f5">BREAKPOINT RULES — PHONE LANDSCAPE 844×390</text>
+  <text x="40" y="96" font-size="9" fill="#7e93a8">SAME CHROME — WIDTH RETURNS AT LANDSCAPE</text>
+  <circle cx="48" cy="126" r="8" fill="none" stroke="#ff9f43" stroke-width="2"/>
+  <text x="48" y="130" font-size="8" fill="#ff9f43" text-anchor="middle">1</text>
+  <text x="64" y="130" font-size="11" fill="#cfe6f5">PILLS RETURN — HAMBURGER GONE</text>
+  <circle cx="48" cy="160" r="8" fill="none" stroke="#ff9f43" stroke-width="2"/>
+  <text x="48" y="164" font-size="8" fill="#ff9f43" text-anchor="middle">2</text>
+  <text x="64" y="164" font-size="11" fill="#cfe6f5">BODY LEFT, MODULES RIGHT (BL-1.3/1.4)</text>
+  <circle cx="48" cy="194" r="8" fill="none" stroke="#ff9f43" stroke-width="2"/>
+  <text x="48" y="198" font-size="8" fill="#ff9f43" text-anchor="middle">3</text>
+  <text x="64" y="198" font-size="11" fill="#cfe6f5">HOOK KIT COLLAPSES TO BUTTON + LINK</text>
+  <circle cx="48" cy="234" r="8" fill="none" stroke="#ff9f43" stroke-width="2"/>
+  <text x="48" y="238" font-size="8" fill="#ff9f43" text-anchor="middle">4</text>
+  <text x="64" y="238" font-size="11" fill="#cfe6f5">RELATED 2-UP IN THE RIGHT COLUMN</text>
+  <text x="40" y="420" font-size="10" fill="#4a5e75">PORTRAIT BEHAVIOUR: MOBILE PORTRAIT WIREFRAMES ON THIS PAGE</text>
+
+  <rect x="452" y="100" width="410" height="220" rx="22" fill="#121a26" stroke="#223349" stroke-width="2.5"/>
+  <circle cx="461" cy="210" r="2.5" fill="#4a5e75"/>
+  <text x="667" y="340" font-size="11" fill="#7e93a8" text-anchor="middle">PHONE · 844 × 390 (LANDSCAPE)</text>
+  <rect x="855" y="190" width="3" height="40" rx="1.5" fill="#223349"/>
+  <rect x="466" y="112" width="382" height="196" rx="10" fill="#0b0f16" stroke="#2a3c55"/>
+  <rect x="466" y="112" width="382" height="24" rx="10" fill="#121a26"/>
+  <line x1="466" y1="136" x2="848" y2="136" stroke="#223349"/>
+  <rect x="474" y="117" width="32" height="11" rx="3" fill="none" stroke="#46e6ff" stroke-dasharray="3 2"/>
+  <rect x="510" y="121" width="24" height="5" rx="2" fill="#223349"/>
+  <rect x="672" y="116" width="26" height="14" rx="4" fill="none" stroke="#2a3c55"/>
+  <text x="685" y="126" font-size="8" fill="#7e93a8" text-anchor="middle">HOME</text>
+  <rect x="702" y="116" width="26" height="14" rx="4" fill="none" stroke="#ff9f43" stroke-width="4" stroke-opacity="0.22"/>
+  <rect x="702" y="116" width="26" height="14" rx="4" fill="#ff9f43" fill-opacity="0.1" stroke="#ff9f43" stroke-width="2"/>
+  <text x="715" y="126" font-size="8" fill="#ff9f43" text-anchor="middle">BLOG</text>
+  <rect x="732" y="116" width="48" height="14" rx="4" fill="none" stroke="#2a3c55"/>
+  <text x="756" y="126" font-size="8" fill="#7e93a8" text-anchor="middle">PORTFOLIO</text>
+  <rect x="784" y="116" width="14" height="14" rx="4" fill="none" stroke="#2a3c55"/>
+  <text x="791" y="126" font-size="8" fill="#7e93a8" text-anchor="middle">CV</text>
+  <rect x="802" y="116" width="40" height="14" rx="4" fill="none" stroke="#2a3c55"/>
+  <text x="822" y="126" font-size="8" fill="#7e93a8" text-anchor="middle">CONTACT</text>
+  <line x1="466" y1="296" x2="848" y2="296" stroke="#223349"/>
+  <text x="474" y="308" font-size="8" fill="#7e93a8">COPYRIGHT · QUICK LINKS</text>
+
+  <text x="474" y="148" font-size="8" fill="#7e93a8">← BLOG · DEVLOG</text>
+  <rect x="474" y="152" width="180" height="10" rx="4" fill="#2a3c55"/>
+  <text x="474" y="172" font-size="7" fill="#7e93a8">12-17 · 6 MIN · #mmo-ai</text>
+  <rect x="474" y="178" width="226" height="48" rx="5" fill="#0e1520" stroke="#7e93a8" stroke-dasharray="4 3" stroke-opacity="0.7"/>
+  <text x="587" y="206" font-size="7" fill="#7e93a8" text-anchor="middle">OG / HERO (BL-1.1)</text>
+  <rect x="474" y="232" width="220" height="5" rx="2" fill="#223349"/>
+  <rect x="474" y="242" width="210" height="5" rx="2" fill="#223349"/>
+  <rect x="474" y="252" width="190" height="5" rx="2" fill="#223349"/>
+  <rect x="474" y="264" width="110" height="13" rx="4" fill="none" stroke="#ff9f43" stroke-width="3" stroke-opacity="0.22"/>
+  <rect x="474" y="264" width="110" height="13" rx="4" fill="#ff9f43" fill-opacity="0.15" stroke="#ff9f43" stroke-width="2"/>
+  <text x="529" y="273" font-size="7" fill="#ff9f43" text-anchor="middle">POST ON LINKEDIN</text>
+  <rect x="592" y="266" width="36" height="10" rx="5" fill="none" stroke="#2a3c55"/>
+  <text x="610" y="274" font-size="7" fill="#7e93a8" text-anchor="middle">#mmo-ai</text>
+  <rect x="632" y="266" width="30" height="10" rx="5" fill="none" stroke="#2a3c55"/>
+  <text x="647" y="274" font-size="7" fill="#7e93a8" text-anchor="middle">#godot</text>
+
+  <rect x="716" y="146" width="124" height="36" rx="5" fill="#121a26" stroke="#223349"/>
+  <circle cx="730" cy="164" r="8" fill="#0e1520" stroke="#7e93a8" stroke-dasharray="3 2"/>
+  <rect x="744" y="158" width="70" height="5" rx="2" fill="#223349"/>
+  <rect x="744" y="168" width="54" height="4" rx="2" fill="#223349"/>
+  <rect x="716" y="190" width="124" height="62" rx="5" fill="#121a26" stroke="#223349"/>
+  <text x="724" y="204" font-size="8" fill="#7e93a8">RELATED (BL-1.3)</text>
+  <circle cx="728" cy="216" r="3" fill="#ff9f43"/>
+  <rect x="736" y="213" width="90" height="5" rx="2" fill="#223349"/>
+  <circle cx="728" cy="232" r="3" fill="#ff5ad1"/>
+  <rect x="736" y="229" width="80" height="5" rx="2" fill="#223349"/>
+  <rect x="716" y="246" width="124" height="20" rx="4" fill="#ff9f43" fill-opacity="0.15" stroke="#ff9f43" stroke-width="2"/>
+  <text x="778" y="259" font-size="7" fill="#ff9f43" text-anchor="middle">POST ON LINKEDIN</text>
+  <text x="716" y="280" font-size="8" fill="#bf7b7b">DISCUSS ON LINKEDIN →</text>
+  <text x="716" y="290" font-size="7" fill="#7bff7b">VIEW CV →</text>
+
+  <rect x="452" y="352" width="410" height="92" rx="8" fill="#121a26" stroke="#223349"/>
+  <text x="468" y="372" font-size="11" fill="#cfe6f5">LANDSCAPE NOTES</text>
+  <text x="468" y="390" font-size="9.5" fill="#7e93a8">HEIGHT 390 — READING COLUMN GETS PRIORITY</text>
+  <text x="468" y="404" font-size="9.5" fill="#7e93a8">HOOK KIT COLLAPSES TO ONE BUTTON + LINK</text>
+  <text x="468" y="418" font-size="9.5" fill="#7e93a8">AUTHOR + RELATED LIVE IN THE RIGHT COLUMN</text>
+</svg>
