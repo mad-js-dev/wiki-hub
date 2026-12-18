@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-18 17:44 UTC",
+ "generated_at_utc": "2026-12-18 20:18 UTC",
  "platform": {
   "id": "wiki-repo",
   "kind": "platform",
@@ -295,7 +295,7 @@
    "id": "personal-site",
    "kind": "project",
    "name": "Personal Site",
-   "description": "Brayser's pro identity site — one single site: CV centerpiece, portfolio, blog (devlog + LinkedIn hook), contact. Specs + wireframes (desktop/tablet/mobile).",
+   "description": "Brayser's pro identity site — one single site: CV centerpiece, portfolio, blog (devlog + LinkedIn hook), contact. React + Vite (ADR-0001, no component kits); wireframes v1 live.",
    "status": "wip",
    "tags": [
     "web"
@@ -303,6 +303,7 @@
    "repo": null,
    "sections": [
     "overview",
+    "decisions",
     "specs"
    ],
    "files": [
@@ -310,7 +311,7 @@
      "path": "README.md",
      "title": "Personal Site",
      "section": "overview",
-     "body": "# Personal Site\n\nBrayser's personal website — one single site concentrating his professional\nidentity online: a digital, high-grade web experience about his CV, with a\nportfolio of sorts and a blog, plus a contact page.\n\nSTATUS: planned — described at kickoff 2026-12-17. Page docs are slots with\nstable IDs (PG-1..PG-5), substance still TBD per page. Stack and\narchitecture not chosen yet.\n\n(user constraint, stands until superseded) Everything concentrates in ONE\nsingle site — the five pages below are its whole surface.\n\n## Description\n\n- A professional identity online, concentrated in one single site.\n- A digital, high-grade web experience about the CV — the site's centerpiece.\n- A portfolio of sorts — showing Brayser's work.\n- A blog with a dual purpose: a devlog AND a LinkedIn hook for use cases\n  or articles.\n- A contact page for reaching Brayser.\n\n## Pages\n\nOne doc per page (stable IDs; content fills in as the thread settles it):\n\n<!-- subs -->\n- PG-1 — [Home](specs/home.md)\n- PG-2 — [Blog](specs/blog.md)\n- PG-3 — [Portfolio](specs/portfolio.md)\n- PG-4 — [CV](specs/cv.md)\n- PG-5 — [Contact](specs/contact.md)\n\n## Docs map\n\n- `specs/` — one doc per page (this stage); feature specs land here later.\n- `architecture/` — stack and structure decisions (empty until tech planning).\n- `decisions/` — ADRs.\n- `runbooks/` — how to run/build/deploy the site (doc added when tooling\n  exists).\n\nDocumentation lives in this notebook; the code repo is separate (linked\nfrom `hub.json` when it exists). Discussion happens in the Discord thread\n(personal-site).\n",
+     "body": "# Personal Site\n\nBrayser's personal website — one single site concentrating his professional\nidentity online: a digital, high-grade web experience about his CV, with a\nportfolio of sorts and a blog, plus a contact page.\n\nSTATUS: planned-confirmed — kicked off 2026-12-17; stack decided 2026-12-18\n(ADR-0001 — React + Vite, no 3rd-party components, CSS-first CRT);\nbootstrap next. Page slots PG-1..PG-5 stable with per-page open points;\nwireframes v1 live (desktop + tablet lands/port + mobile port/lands,\nblog article page included).\n\n(user constraint, stands until superseded) Everything concentrates in ONE\nsingle site — the five pages below are its whole surface.\n\n## Description\n\n- A professional identity online, concentrated in one single site.\n- A digital, high-grade web experience about the CV — the site's centerpiece.\n- A portfolio of sorts — showing Brayser's work.\n- A blog with a dual purpose: a devlog AND a LinkedIn hook for use cases\n  or articles.\n- A contact page for reaching Brayser.\n\n## Tech stack (ADR-0001 — 2026-12-18)\n\nFull rationale in [ADR-0001](decisions/0001-react-vite-stack.md). In short:\n\n- React + Vite + TypeScript — plain SPA (no Next.js, no SSR need).\n- React Router for Home / Blog / Portfolio / CV / Contact.\n- Tailwind CSS v4 utilities + bespoke CSS for the CRT layer.\n- User constraint: no 3rd-party component libraries — the design system\n  is ours; inline SVG icons only.\n- CRT FX: CSS-first (scanlines, glow, flicker, roll-bar); PixiJS canvas\n  as phase-2 progressive enhancement.\n- Content: local Markdown compiled at build time (no CMS, no backend,\n  no state library).\n- Fonts: JetBrains Mono + Archivo via Google CDN (self-host later).\n- Hosting: GitHub Pages — public repo `mad-js-dev/personal-site`,\n  deploy on push to main.\n- Design direction locked alongside the stack: CRT/terminal home\n  (option 2, iterations v2.1–v2.3 shown 2026-12-18).\n\n## Pages\n\nOne doc per page (stable IDs; content fills in as the thread settles it):\n\n<!-- subs -->\n- PG-1 — [Home](specs/home.md)\n- PG-2 — [Blog](specs/blog.md)\n- PG-3 — [Portfolio](specs/portfolio.md)\n- PG-4 — [CV](specs/cv.md)\n- PG-5 — [Contact](specs/contact.md)\n\n## Docs map\n\n- `specs/` — one doc per page (this stage); feature specs land here later.\n- `architecture/` — stack and structure decisions (empty until tech planning).\n- `decisions/` — ADRs.\n- `runbooks/` — how to run/build/deploy the site (doc added when tooling\n  exists).\n\nDocumentation lives in this notebook; the code repo is separate (linked\nfrom `hub.json` when it exists). Discussion happens in the Discord thread\n(personal-site).\n",
      "sub": [
       {
        "t": "Home",
@@ -333,6 +334,12 @@
        "p": "specs/contact.md"
       }
      ]
+    },
+    {
+     "path": "decisions/0001-react-vite-stack.md",
+     "title": "ADR-0001: Site stack — React + Vite, no 3rd-party components, CSS-first CRT",
+     "section": "decisions",
+     "body": "# ADR-0001: Site stack — React + Vite, no 3rd-party components, CSS-first CRT\n\nSTATUS: settled — 2026-12-18, agreed in the personal-site thread.\n\n## Context\n\nThe personal site moves to React (\"we are transitioning to react\"). It\nmust ship visible product fast: a bespoke CRT-inspired design (home\noption 2 chosen 2026-12-18), five pages plus blog content. User\nconstraints stated 2026-12-18:\n\n- React is mandatory.\n- No 3rd-party component libraries for now — \"focus in product more\n  than architecture (we need results, although quality ones over tech\n  complexity)\".\n- CRT effects may end up as videos or PixiJS canvas work later.\n\n## Decision\n\n- React + Vite + TypeScript; plain SPA with React Router for the five\n  pages + blog. Next.js rejected for now: no SSR/server-function need,\n  framework weight without payoff. Revisit only if SEO prerendering\n  becomes a requirement (then: static-export route as a superseding ADR).\n- Tailwind CSS v4 as the utility layer + hand-written bespoke CSS for\n  the CRT experience (phosphor, scanlines, glow, roll-bar, flicker).\n  The design system is first-party by constraint — component vendors\n  are out.\n- Icon vocabulary: inline SVG only (no icon packages).\n- CRT motion/FX: CSS animations first. PixiJS/WebGL canvas is a phase-2\n  progressive enhancement (curvature distortion, shimmer/glitch\n  shaders); the CSS home must stand alone without it, and\n  prefers-reduced-motion is respected.\n- Content: local Markdown files compiled at build time (front-matter +\n  build script → JSON). No backend, no CMS, no state library. MDX\n  deferred until posts need embedded components.\n- Fonts: Google CDN (JetBrains Mono + Archivo); self-hosting is a later\n  polish task.\n- Hosting: GitHub Pages, public repo mad-js-dev/personal-site (the code\n  repo of this notebook's project); deploys on push to main.\n\n## Consequences\n\n- Every visual decision is owned: the CRT design system lives in the\n  repo as tokens + CSS, not in a vendor kit — quality comes from\n  discipline, not components.\n- A PixiJS layer can be introduced without re-architecture (canvas\n  overlays the CSS layout, feature-detected).\n- SEO is client-render-only at first; LinkedIn distribution carries\n  reach meanwhile; prerendering stays an open option, recorded as a\n  superseding-ADR trigger.\n- If Tailwind ever fights the CRT aesthetics, the fallback is CSS\n  Modules with zero re-platforming.\n"
     },
     {
      "path": "specs/article-page.md",
