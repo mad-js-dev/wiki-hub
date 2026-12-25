@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" font-family="Segoe UI, Arial, sans-serif">
+  <rect x="1" y="1" width="898" height="468" rx="12" fill="#0b0f16" stroke="#223349" stroke-width="2"/>
+  <text x="34" y="38" fill="#cfe6f5" font-size="17" font-weight="bold">Crust composition — Goldschmidt groups as deposit overlays</text>
+
+  <!-- level scale -->
+  <text x="34" y="188" fill="#7e93a8" font-size="13">level +1</text>
+  <text x="34" y="222" fill="#46e6ff" font-size="13">level 0 · sea</text>
+  <text x="34" y="256" fill="#7e93a8" font-size="13">level −1</text>
+  <text x="34" y="290" fill="#7e93a8" font-size="13">level −2</text>
+  <text x="34" y="324" fill="#7e93a8" font-size="13">level −3</text>
+  <text x="34" y="358" fill="#7e93a8" font-size="13">level −4</text>
+  <text x="34" y="392" fill="#7e93a8" font-size="13">level −5</text>
+  <line x1="36" y1="212" x2="780" y2="212" stroke="#46e6ff" stroke-width="2" stroke-dasharray="10 6"/>
+
+  <!-- lithophile strata bands, wavy boundaries -->
+  <rect x="104" y="130" width="676" height="32" fill="#12364f"/>
+  <path d="M 104 180 Q 180 172 260 180 T 420 180 T 580 180 T 720 178 L 780 180" fill="none" stroke="#2a4a3a" stroke-width="2"/>
+  <rect x="104" y="212" width="676" height="32" fill="#0e2536"/>
+  <path d="M 104 262 Q 190 254 280 262 T 460 262 T 640 260 L 780 262" fill="none" stroke="#2a4358" stroke-width="2"/>
+  <rect x="104" y="246" width="676" height="32" fill="#0c1f2e"/>
+  <path d="M 104 296 Q 190 288 290 296 T 470 296 T 650 294 L 780 296" fill="none" stroke="#2a4358" stroke-width="2"/>
+  <rect x="104" y="280" width="676" height="32" fill="#11283a"/>
+  <path d="M 104 330 Q 200 322 300 330 T 480 330 T 660 328 L 780 330" fill="none" stroke="#2a4358" stroke-width="2"/>
+  <rect x="104" y="314" width="676" height="32" fill="#0c1f2e"/>
+  <path d="M 104 364 Q 200 356 310 364 T 500 364 T 670 362 L 780 364" fill="none" stroke="#2a4358" stroke-width="2"/>
+  <rect x="104" y="348" width="676" height="32" fill="#11283a"/>
+  <path d="M 104 398 Q 210 390 320 398 T 510 398 T 680 396 L 780 398" fill="none" stroke="#2a4358" stroke-width="2"/>
+  <rect x="104" y="382" width="676" height="32" fill="#0c1f2e"/>
+  <text x="118" y="234" fill="#5b7ba0" font-size="13">lithophile strata — rock-forming silicate stack (uniform base, phase 1) · boundaries themselves are curves</text>
+  <text x="118" y="298" fill="#5b7ba0" font-size="13">lithophile strata</text>
+  <text x="118" y="406" fill="#5b7ba0" font-size="13">lithophile strata</text>
+  <text x="118" y="152" fill="#7bff7b" font-size="13">surface band — land / water / plants color-coding</text>
+
+  <!-- siderophile lens, levels -1..-3 -->
+  <path d="M 420 240 Q 520 222 600 240 Q 668 274 560 318 Q 468 292 420 240 Z" fill="#ff9f43" fill-opacity="0.3" stroke="#ff9f43" stroke-width="2.5" stroke-dasharray="8 5"/>
+  <text x="508" y="286" fill="#ff9f43" font-size="13">siderophile · −1..−3</text>
+  <!-- chalcophile lens, levels -2..-4 -->
+  <path d="M 618 274 Q 700 260 756 274 Q 800 306 716 344 Q 650 320 618 274 Z" fill="#ffd166" fill-opacity="0.25" stroke="#ffd166" stroke-width="2.5" stroke-dasharray="8 5"/>
+  <text x="700" y="330" fill="#ffd166" font-size="13">chalcophile · −2..−4</text>
+
+  <!-- gem pocket (lithophile-hosted) -->
+  <g fill="#ff5ad1" stroke="#ff5ad1" stroke-width="1.5">
+    <path d="M 300 296 l 12 16 -9 9 -12 -13 z"/>
+    <path d="M 326 304 l 9 12 -8 8 -10 -11 z"/>
+    <path d="M 312 284 l 8 10 -7 7 -9 -10 z"/>
+    <path d="M 342 292 l 7 9 -6 6 -8 -8 z"/>
+  </g>
+  <text x="292" y="270" fill="#ff5ad1" font-size="13">gem pocket — lithophile-hosted (no separate group)</text>
+
+  <!-- plan-view inset -->
+  <rect x="800" y="140" width="92" height="92" rx="6" fill="#121a26" stroke="#223349"/>
+  <text x="806" y="158" fill="#7e93a8" font-size="11">plan view</text>
+  <ellipse cx="846" cy="196" rx="32" ry="20" fill="none" stroke="#ff9f43" stroke-width="2" stroke-dasharray="5 4"/>
+  <ellipse cx="856" cy="208" rx="18" ry="11" fill="none" stroke="#ffd166" stroke-width="2" stroke-dasharray="4 3"/>
+  <text x="806" y="248" fill="#7e93a8" font-size="10">closed curve</text>
+  <text x="806" y="259" fill="#7e93a8" font-size="10">+ level range</text>
+
+  <text x="34" y="444" fill="#7e93a8" font-size="13">base = pure lithophile everywhere · deposit overlays = one closed-curve vector map per group, tagged group + level range · minerals are composites (Part 2) · overlap: gem > metal > rock</text>
+</svg>

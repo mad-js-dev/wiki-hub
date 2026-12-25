@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 470" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <pattern id="g" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M60 0H0V60" fill="none" stroke="#1b2939" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect x="6" y="6" width="868" height="458" rx="12" fill="#0b0f16"/>
+  <rect x="6" y="6" width="868" height="458" rx="12" fill="url(#g)" opacity="0.5"/>
+  <rect x="6" y="6" width="868" height="458" rx="12" fill="none" stroke="#223349" stroke-width="2.5"/>
+  <text x="24" y="32" font-size="13" fill="#7e93a8">PG-2 · BLOG — TABLET PORTRAIT WIREFRAME v1 (PROPOSAL)</text>
+
+  <rect x="24" y="46" width="424" height="398" rx="8" fill="#121a26" stroke="#223349"/>
+  <text x="40" y="78" font-size="13" fill="#cfe6f5">BREAKPOINT RULES — TABLET PORTRAIT 768×1024</text>
+  <text x="40" y="96" font-size="9" fill="#7e93a8">SAME CHROME — PILL NAV KEPT DOWN TO 768</text>
+  <circle cx="48" cy="126" r="8" fill="none" stroke="#ff9f43" stroke-width="2"/>
+  <text x="48" y="130" font-size="8" fill="#ff9f43" text-anchor="middle">1</text>
+  <text x="64" y="130" font-size="11" fill="#cfe6f5">NAV PILLS KEPT — NO HAMBURGER YET</text>
+  <circle cx="48" cy="160" r="8" fill="none" stroke="#ff9f43" stroke-width="2"/>
+  <text x="48" y="164" font-size="8" fill="#ff9f43" text-anchor="middle">2</text>
+  <text x="64" y="164" font-size="11" fill="#cfe6f5">CHIPS FIT ONE ROW AT THIS WIDTH</text>
+  <circle cx="48" cy="194" r="8" fill="none" stroke="#ff9f43" stroke-width="2"/>
+  <text x="48" y="198" font-size="8" fill="#ff9f43" text-anchor="middle">3</text>
+  <text x="64" y="198" font-size="11" fill="#cfe6f5">SIDEBAR DROPS BELOW THE STREAM</text>
+  <text x="64" y="212" font-size="10" fill="#7e93a8">about · linkedin hook (PG-2.2) · tags (PG-2.3)</text>
+  <circle cx="48" cy="236" r="8" fill="none" stroke="#ff9f43" stroke-width="2"/>
+  <text x="48" y="240" font-size="8" fill="#ff9f43" text-anchor="middle">4</text>
+  <text x="64" y="240" font-size="11" fill="#cfe6f5">FEATURED CARD FULL-WIDTH</text>
+  <text x="40" y="420" font-size="10" fill="#4a5e75">MOBILE PORTRAIT WIREFRAMES: NEXT SECTION OF THIS PAGE</text>
+
+  <rect x="520" y="24" width="316" height="422" rx="22" fill="#121a26" stroke="#223349" stroke-width="2.5"/>
+  <circle cx="678" cy="41" r="3" fill="#4a5e75"/>
+  <text x="678" y="462" font-size="11" fill="#7e93a8" text-anchor="middle">TABLET · 768 × 1024 (PORTRAIT)</text>
+  <rect x="648" y="428" width="60" height="3" rx="1.5" fill="#223349"/>
+  <rect x="536" y="52" width="284" height="366" rx="10" fill="#0b0f16" stroke="#2a3c55"/>
+  <rect x="536" y="52" width="284" height="30" rx="10" fill="#121a26"/>
+  <line x1="536" y1="82" x2="820" y2="82" stroke="#223349"/>
+  <rect x="544" y="59" width="36" height="12" rx="3" fill="none" stroke="#46e6ff" stroke-dasharray="3 2"/>
+  <rect x="586" y="62" width="30" height="6" rx="3" fill="#223349"/>
+  <rect x="628" y="57" width="28" height="16" rx="4" fill="none" stroke="#2a3c55"/>
+  <text x="642" y="68" font-size="8" fill="#7e93a8" text-anchor="middle">HOME</text>
+  <rect x="660" y="57" width="28" height="16" rx="4" fill="none" stroke="#ff9f43" stroke-width="5" stroke-opacity="0.22"/>
+  <rect x="660" y="57" width="28" height="16" rx="4" fill="#ff9f43" fill-opacity="0.1" stroke="#ff9f43" stroke-width="2"/>
+  <text x="674" y="68" font-size="8" fill="#ff9f43" text-anchor="middle">BLOG</text>
+  <rect x="692" y="57" width="52" height="16" rx="4" fill="none" stroke="#2a3c55"/>
+  <text x="718" y="68" font-size="8" fill="#7e93a8" text-anchor="middle">PORTFOLIO</text>
+  <rect x="748" y="57" width="16" height="16" rx="4" fill="none" stroke="#2a3c55"/>
+  <text x="756" y="68" font-size="8" fill="#7e93a8" text-anchor="middle">CV</text>
+  <rect x="768" y="57" width="44" height="16" rx="4" fill="none" stroke="#2a3c55"/>
+  <text x="790" y="68" font-size="8" fill="#7e93a8" text-anchor="middle">CONTACT</text>
+  <line x1="536" y1="392" x2="820" y2="392" stroke="#223349"/>
+  <text x="544" y="405" font-size="8" fill="#7e93a8">COPYRIGHT · QUICK LINKS (COMPACT)</text>
+
+  <text x="544" y="96" font-size="8" fill="#7e93a8">STREAM (PG-2.1 TBD)</text>
+  <rect x="544" y="100" width="56" height="18" rx="9" fill="#ff9f43" fill-opacity="0.15" stroke="#ff9f43" stroke-width="2"/>
+  <text x="572" y="112" font-size="8" fill="#ff9f43" text-anchor="middle">DEVLOG</text>
+  <rect x="608" y="100" width="62" height="18" rx="9" fill="none" stroke="#2a3c55"/>
+  <text x="639" y="112" font-size="8" fill="#7e93a8" text-anchor="middle">ARTICLES</text>
+  <rect x="678" y="100" width="38" height="18" rx="9" fill="none" stroke="#2a3c55"/>
+  <text x="697" y="112" font-size="8" fill="#7e93a8" text-anchor="middle">ALL</text>
+  <rect x="544" y="134" width="268" height="46" rx="6" fill="#0e1520" stroke="#ff9f43" stroke-width="5" stroke-opacity="0.22"/>
+  <rect x="544" y="134" width="268" height="46" rx="6" fill="#0e1520" stroke="#ff9f43" stroke-width="2"/>
+  <rect x="552" y="140" width="130" height="8" rx="3" fill="#2a3c55"/>
+  <text x="552" y="162" font-size="8" fill="#ff9f43">DEVLOG · 12-17</text>
+  <rect x="552" y="168" width="200" height="5" rx="2" fill="#223349"/>
+  <circle cx="554" cy="198" r="3" fill="#ff9f43"/>
+  <rect x="562" y="195" width="130" height="6" rx="3" fill="#223349"/>
+  <text x="800" y="201" font-size="8" fill="#4a5e75" text-anchor="end">12-14</text>
+  <circle cx="554" cy="220" r="3" fill="#ff9f43"/>
+  <rect x="562" y="217" width="120" height="6" rx="3" fill="#223349"/>
+  <text x="800" y="223" font-size="8" fill="#4a5e75" text-anchor="end">12-10</text>
+  <circle cx="554" cy="242" r="3" fill="#ff5ad1"/>
+  <rect x="562" y="239" width="135" height="6" rx="3" fill="#223349"/>
+  <text x="800" y="245" font-size="8" fill="#4a5e75" text-anchor="end">12-03</text>
+  <circle cx="554" cy="264" r="3" fill="#ff9f43"/>
+  <rect x="562" y="261" width="125" height="6" rx="3" fill="#223349"/>
+  <text x="800" y="267" font-size="8" fill="#4a5e75" text-anchor="end">11-28</text>
+  <circle cx="554" cy="286" r="3" fill="#ff5ad1"/>
+  <rect x="562" y="283" width="130" height="6" rx="3" fill="#223349"/>
+  <text x="800" y="289" font-size="8" fill="#4a5e75" text-anchor="end">11-20</text>
+  <circle cx="554" cy="308" r="3" fill="#ff5ad1"/>
+  <rect x="562" y="305" width="118" height="6" rx="3" fill="#223349"/>
+  <text x="800" y="311" font-size="8" fill="#4a5e75" text-anchor="end">11-12</text>
+  <text x="544" y="330" font-size="8" fill="#4a5e75">ABOUT · LINKEDIN · TAGS ↓ (PG-2.2/2.3)</text>
+  <rect x="544" y="338" width="100" height="5" rx="2" fill="#223349"/>
+  <rect x="544" y="348" width="80" height="5" rx="2" fill="#223349"/>
+  <rect x="544" y="358" width="90" height="5" rx="2" fill="#223349"/>
+  <rect x="652" y="338" width="100" height="5" rx="2" fill="#223349"/>
+  <rect x="652" y="348" width="85" height="5" rx="2" fill="#223349"/>
+  <rect x="652" y="358" width="70" height="5" rx="2" fill="#223349"/>
+</svg>

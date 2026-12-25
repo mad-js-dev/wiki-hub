@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 470" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <pattern id="gc" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M60 0H0V60" fill="none" stroke="#16241b" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect x="6" y="6" width="854" height="458" rx="12" fill="#0a0f0c"/>
+  <rect x="6" y="6" width="854" height="458" rx="12" fill="url(#gc)" opacity="0.5"/>
+  <rect x="6" y="6" width="854" height="458" rx="12" fill="none" stroke="#2a4a37" stroke-width="2.5"/>
+  <text x="24" y="34" font-size="13" fill="#7ea893">FRM-L · HANDOVER — DESKTOP WIREFRAME v1</text>
+  <text x="852" y="34" font-size="13" fill="#4a7562" text-anchor="end">ONE SINGLE SITE</text>
+
+  <!-- machine glass during handover -->
+  <rect x="24" y="46" width="100" height="410" rx="8" fill="#121c15" stroke="#2a4a37"/>
+  <text x="74" y="70" font-size="10" fill="#57795f" text-anchor="middle" transform="rotate(90 74 70)">NAV KEYS PERSIST</text>
+  <rect x="138" y="46" width="700" height="410" rx="10" fill="#03120b" stroke="#2a4a37"/>
+
+  <!-- boot lines typed line-by-line (mobile-style, stacked) UNDER whoami position -->
+  <text x="160" y="118" font-size="12" fill="#3f7a55">handover — boot types line by line (mobile boot style, stacked vertical)</text>
+  <text x="172" y="150" font-size="12" fill="#49f59c" font-family="JetBrains Mono, monospace">00:00.01 [ OK ] network.link</text>
+  <text x="172" y="176" font-size="12" fill="#49f59c" font-family="JetBrains Mono, monospace">00:00.04 [ OK ] portfolio.mount</text>
+  <text x="172" y="202" font-size="12" fill="#3f7a55" font-family="JetBrains Mono, monospace">00:00.08 [ OK ] cv.compile▊   ← typing…</text>
+  <text x="172" y="228" font-size="12" fill="#224534" font-family="JetBrains Mono, monospace">00:00.11 [ OK ] blog.stream      (queued)</text>
+  <text x="172" y="254" font-size="12" fill="#224534" font-family="JetBrains Mono, monospace">00:00.14 [ OK ] contact.listen   (queued)</text>
+  <text x="172" y="280" font-size="12" fill="#224534" font-family="JetBrains Mono, monospace">00:00.15 [ OK ] all systems READY</text>
+
+  <!-- whoami + hero ghost appear after boot -->
+  <rect x="160" y="308" width="560" height="90" rx="8" fill="none" stroke="#2a4a37" stroke-dasharray="4 4"/>
+  <text x="176" y="332" font-size="13" fill="#2c5c3f">$ whoami — BRAYSER BRYCE'R ▊   ← fades in when boot completes</text>
+  <rect x="176" y="344" width="270" height="10" rx="4" fill="#224534"/>
+  <rect x="176" y="362" width="230" height="10" rx="4" fill="#224534"/>
+  <text x="176" y="392" font-size="11" fill="#3f7a55">then hero, cards 2×2 + HUD dock in (existing entrance timeline)</text>
+
+  <!-- annotation -->
+  <text x="24" y="470" font-size="11" fill="#57795f">— loader disappears at boot start; desktop stacks the same vertical boot the mobile home already uses</text>
+
+</svg>

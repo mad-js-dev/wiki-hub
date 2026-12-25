@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wiki Hub — platform docs & project wikis</title>
+<link rel="stylesheet" href="app.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📓</text></svg>">
+</head>
+<body>
+<div id="app">
+  <div id="mobilebar">
+    <button id="rail-toggle" aria-controls="sidebar" aria-expanded="false" aria-label="Toggle navigation rail">☰</button>
+    <div class="mb-title">📓 Wiki Hub</div>
+  </div>
+  <aside id="sidebar">
+    <header>
+      <h1>📓 Wiki Hub</h1>
+      <input id="search" type="search" placeholder="Search pages…" autocomplete="off">
+    </header>
+    <nav id="nav" aria-label="notebooks"></nav>
+    <footer id="meta"></footer>
+  </aside>
+  <main id="main">
+    <div id="content"></div>
+  </main>
+  <div id="rail-backdrop"></div>
+</div>
+<script src="vendor/marked.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

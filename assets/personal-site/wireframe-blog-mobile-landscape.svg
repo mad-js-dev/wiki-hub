@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 470" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <pattern id="g" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M60 0H0V60" fill="none" stroke="#1b2939" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect x="6" y="6" width="868" height="458" rx="12" fill="#0b0f16"/>
+  <rect x="6" y="6" width="868" height="458" rx="12" fill="url(#g)" opacity="0.5"/>
+  <rect x="6" y="6" width="868" height="458" rx="12" fill="none" stroke="#223349" stroke-width="2.5"/>
+  <text x="24" y="32" font-size="13" fill="#7e93a8">PG-2 · BLOG — MOBILE LANDSCAPE WIREFRAME v1 (PROPOSAL)</text>
+
+  <rect x="24" y="46" width="372" height="398" rx="8" fill="#121a26" stroke="#223349"/>
+  <text x="40" y="78" font-size="13" fill="#cfe6f5">BREAKPOINT RULES — PHONE LANDSCAPE 844×390</text>
+  <text x="40" y="96" font-size="9" fill="#7e93a8">SAME CHROME — WIDTH RETURNS AT LANDSCAPE</text>
+  <circle cx="48" cy="126" r="8" fill="none" stroke="#ff9f43" stroke-width="2"/>
+  <text x="48" y="130" font-size="8" fill="#ff9f43" text-anchor="middle">1</text>
+  <text x="64" y="130" font-size="11" fill="#cfe6f5">PILLS RETURN — HAMBURGER GONE</text>
+  <circle cx="48" cy="160" r="8" fill="none" stroke="#ff9f43" stroke-width="2"/>
+  <text x="48" y="164" font-size="8" fill="#ff9f43" text-anchor="middle">2</text>
+  <text x="64" y="164" font-size="11" fill="#cfe6f5">STREAM LEFT, MODULES RIGHT (PG-2.2)</text>
+  <text x="64" y="178" font-size="10" fill="#7e93a8">about + linkedin hook as compact boxes</text>
+  <circle cx="48" cy="200" r="8" fill="none" stroke="#ff9f43" stroke-width="2"/>
+  <text x="48" y="204" font-size="8" fill="#ff9f43" text-anchor="middle">3</text>
+  <text x="64" y="204" font-size="11" fill="#cfe6f5">TAGS AS ONE CHIP ROW (PG-2.3)</text>
+  <circle cx="48" cy="234" r="8" fill="none" stroke="#ff9f43" stroke-width="2"/>
+  <text x="48" y="238" font-size="8" fill="#ff9f43" text-anchor="middle">4</text>
+  <text x="64" y="238" font-size="11" fill="#cfe6f5">FEED COMPACTS TO 4 POSTS</text>
+  <text x="40" y="420" font-size="10" fill="#4a5e75">PORTRAIT BEHAVIOUR: MOBILE PORTRAIT WIREFRAMES ON THIS PAGE</text>
+
+  <rect x="452" y="100" width="410" height="220" rx="22" fill="#121a26" stroke="#223349" stroke-width="2.5"/>
+  <circle cx="461" cy="210" r="2.5" fill="#4a5e75"/>
+  <text x="667" y="340" font-size="11" fill="#7e93a8" text-anchor="middle">PHONE · 844 × 390 (LANDSCAPE)</text>
+  <rect x="855" y="190" width="3" height="40" rx="1.5" fill="#223349"/>
+  <rect x="466" y="112" width="382" height="196" rx="10" fill="#0b0f16" stroke="#2a3c55"/>
+  <rect x="466" y="112" width="382" height="24" rx="10" fill="#121a26"/>
+  <line x1="466" y1="136" x2="848" y2="136" stroke="#223349"/>
+  <rect x="474" y="117" width="32" height="11" rx="3" fill="none" stroke="#46e6ff" stroke-dasharray="3 2"/>
+  <rect x="510" y="121" width="24" height="5" rx="2" fill="#223349"/>
+  <rect x="672" y="116" width="26" height="14" rx="4" fill="none" stroke="#2a3c55"/>
+  <text x="685" y="126" font-size="8" fill="#7e93a8" text-anchor="middle">HOME</text>
+  <rect x="702" y="116" width="26" height="14" rx="4" fill="none" stroke="#ff9f43" stroke-width="4" stroke-opacity="0.22"/>
+  <rect x="702" y="116" width="26" height="14" rx="4" fill="#ff9f43" fill-opacity="0.1" stroke="#ff9f43" stroke-width="2"/>
+  <text x="715" y="126" font-size="8" fill="#ff9f43" text-anchor="middle">BLOG</text>
+  <rect x="732" y="116" width="48" height="14" rx="4" fill="none" stroke="#2a3c55"/>
+  <text x="756" y="126" font-size="8" fill="#7e93a8" text-anchor="middle">PORTFOLIO</text>
+  <rect x="784" y="116" width="14" height="14" rx="4" fill="none" stroke="#2a3c55"/>
+  <text x="791" y="126" font-size="8" fill="#7e93a8" text-anchor="middle">CV</text>
+  <rect x="802" y="116" width="40" height="14" rx="4" fill="none" stroke="#2a3c55"/>
+  <text x="822" y="126" font-size="8" fill="#7e93a8" text-anchor="middle">CONTACT</text>
+  <line x1="466" y1="296" x2="848" y2="296" stroke="#223349"/>
+  <text x="474" y="308" font-size="8" fill="#7e93a8">COPYRIGHT · QUICK LINKS</text>
+
+  <text x="474" y="150" font-size="8" fill="#7e93a8">STREAM (PG-2.1 TBD)</text>
+  <rect x="474" y="156" width="52" height="16" rx="8" fill="#ff9f43" fill-opacity="0.15" stroke="#ff9f43" stroke-width="2"/>
+  <text x="500" y="167" font-size="8" fill="#ff9f43" text-anchor="middle">DEVLOG</text>
+  <rect x="532" y="156" width="58" height="16" rx="8" fill="none" stroke="#2a3c55"/>
+  <text x="561" y="167" font-size="8" fill="#7e93a8" text-anchor="middle">ARTICLES</text>
+  <rect x="596" y="156" width="32" height="16" rx="8" fill="none" stroke="#2a3c55"/>
+  <text x="612" y="167" font-size="8" fill="#7e93a8" text-anchor="middle">ALL</text>
+  <rect x="474" y="180" width="226" height="40" rx="5" fill="#0e1520" stroke="#ff9f43" stroke-width="4" stroke-opacity="0.22"/>
+  <rect x="474" y="180" width="226" height="40" rx="5" fill="#0e1520" stroke="#ff9f43" stroke-width="2"/>
+  <rect x="482" y="186" width="110" height="7" rx="3" fill="#2a3c55"/>
+  <text x="482" y="206" font-size="8" fill="#ff9f43">DEVLOG · 12-17</text>
+  <rect x="482" y="209" width="180" height="4" rx="2" fill="#223349"/>
+  <circle cx="480" cy="232" r="3" fill="#ff9f43"/>
+  <rect x="488" y="229" width="110" height="5" rx="2" fill="#223349"/>
+  <text x="692" y="235" font-size="8" fill="#4a5e75" text-anchor="end">12-14</text>
+  <circle cx="480" cy="250" r="3" fill="#ff9f43"/>
+  <rect x="488" y="247" width="100" height="5" rx="2" fill="#223349"/>
+  <text x="692" y="253" font-size="8" fill="#4a5e75" text-anchor="end">12-10</text>
+  <circle cx="480" cy="268" r="3" fill="#ff5ad1"/>
+  <rect x="488" y="265" width="115" height="5" rx="2" fill="#223349"/>
+  <text x="692" y="271" font-size="8" fill="#4a5e75" text-anchor="end">12-03</text>
+  <circle cx="480" cy="286" r="3" fill="#ff9f43"/>
+  <rect x="488" y="283" width="105" height="5" rx="2" fill="#223349"/>
+  <text x="692" y="289" font-size="8" fill="#4a5e75" text-anchor="end">11-28</text>
+
+  <rect x="716" y="146" width="124" height="52" rx="5" fill="#121a26" stroke="#223349"/>
+  <text x="724" y="162" font-size="8" fill="#7e93a8">ABOUT ME</text>
+  <circle cx="732" cy="180" r="10" fill="#0e1520" stroke="#7e93a8" stroke-dasharray="3 2"/>
+  <rect x="748" y="174" width="70" height="5" rx="2" fill="#223349"/>
+  <rect x="748" y="186" width="54" height="5" rx="2" fill="#223349"/>
+  <rect x="716" y="204" width="124" height="44" rx="5" fill="#121a26" stroke="#ff9f43" stroke-width="4" stroke-opacity="0.22"/>
+  <rect x="716" y="204" width="124" height="44" rx="5" fill="#121a26" stroke="#ff9f43" stroke-width="2"/>
+  <text x="724" y="218" font-size="8" fill="#ff9f43">LINKEDIN HOOK</text>
+  <rect x="722" y="224" width="28" height="14" rx="4" fill="none" stroke="#2a3c55"/>
+  <text x="736" y="234" font-size="8" fill="#7e93a8" text-anchor="middle">SHARE</text>
+  <rect x="756" y="224" width="44" height="14" rx="4" fill="none" stroke="#2a3c55"/>
+  <text x="778" y="234" font-size="8" fill="#7e93a8" text-anchor="middle">OG CARD</text>
+  <rect x="722" y="240" width="80" height="4" rx="2" fill="#223349"/>
+  <text x="716" y="270" font-size="8" fill="#4a5e75">TAGS (PG-2.3)</text>
+  <rect x="716" y="276" width="30" height="14" rx="7" fill="none" stroke="#2a3c55"/>
+  <text x="731" y="286" font-size="8" fill="#7e93a8" text-anchor="middle">RUST</text>
+  <rect x="750" y="276" width="34" height="14" rx="7" fill="none" stroke="#2a3c55"/>
+  <text x="767" y="286" font-size="8" fill="#7e93a8" text-anchor="middle">REACT</text>
+  <rect x="788" y="276" width="26" height="14" rx="7" fill="none" stroke="#2a3c55"/>
+  <text x="801" y="286" font-size="8" fill="#7e93a8" text-anchor="middle">SQL</text>
+
+  <rect x="452" y="352" width="410" height="92" rx="8" fill="#121a26" stroke="#223349"/>
+  <text x="468" y="372" font-size="11" fill="#cfe6f5">LANDSCAPE NOTES</text>
+  <text x="468" y="390" font-size="9.5" fill="#7e93a8">HEIGHT 390 — EVERYTHING AIMS TO FIT ONE SCREEN</text>
+  <text x="468" y="404" font-size="9.5" fill="#7e93a8">PILL NAV RETURNS (WIDTH &gt; HEIGHT) — HAMBURGER ONLY UNDER 768</text>
+  <text x="468" y="418" font-size="9.5" fill="#7e93a8">TAGS ONE ROW; FEED COMPACTS TO 4 POSTS</text>
+</svg>

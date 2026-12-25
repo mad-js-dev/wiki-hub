@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" font-family="Segoe UI, Arial, sans-serif">
+  <rect x="1" y="1" width="898" height="518" rx="12" fill="#0b0f16" stroke="#223349" stroke-width="2"/>
+  <text x="34" y="38" fill="#cfe6f5" font-size="17" font-weight="bold">Avalon — the canonical dev shard (plan sketch)</text>
+
+  <!-- sea -->
+  <rect x="30" y="56" width="840" height="380" rx="8" fill="#0d2438" stroke="#223349"/>
+  <!-- north arrow -->
+  <line x1="806" y1="92" x2="806" y2="70" stroke="#7e93a8" stroke-width="2"/>
+  <polygon points="806,64 800,76 812,76" fill="#7e93a8"/>
+  <text x="800" y="106" fill="#7e93a8" font-size="12">N</text>
+
+  <!-- island: coast + bands -->
+  <g fill="none">
+    <ellipse cx="400" cy="250" rx="290" ry="150" stroke="#46e6ff" stroke-opacity="0.35" stroke-width="5" transform="rotate(-7 400 250)"/>
+    <ellipse cx="400" cy="250" rx="290" ry="150" stroke="#ffd166" stroke-width="2.5" stroke-dasharray="9 6" transform="rotate(-7 400 250)"/>
+    <ellipse cx="392" cy="244" rx="230" ry="118" stroke="#46e6ff" stroke-width="2.5" transform="rotate(-10 392 244)"/>
+    <ellipse cx="386" cy="240" rx="172" ry="88" stroke="#7bff7b" stroke-width="3" transform="rotate(-14 386 240)"/>
+    <ellipse cx="378" cy="234" rx="120" ry="56" stroke="#46e6ff" stroke-width="2.5" transform="rotate(-18 378 234)"/>
+    <ellipse cx="372" cy="230" rx="70" ry="30" stroke="#46e6ff" stroke-width="2.5" transform="rotate(-22 372 230)"/>
+    <ellipse cx="368" cy="226" rx="34" ry="15" stroke="#ffd166" stroke-width="2.5" transform="rotate(-26 368 226)"/>
+  </g>
+  <text x="150" y="330" fill="#7e93a8" font-size="13">sea (level &lt; 0)</text>
+  <text x="118" y="256" fill="#ffd166" font-size="13">coast/beach · level 0</text>
+  <text x="150" y="204" fill="#7bff7b" font-size="13">plants ring · +1..+3</text>
+  <text x="212" y="176" fill="#7e93a8" font-size="13">grassland → hill → peak</text>
+
+  <!-- lake -->
+  <ellipse cx="330" cy="180" rx="44" ry="24" fill="#0d3050" stroke="#46e6ff" stroke-width="2.5"/>
+  <text x="288" y="146" fill="#46e6ff" font-size="13">lake</text>
+  <!-- river -->
+  <path d="M 356 202 C 390 250, 430 300, 520 340 C 580 364, 640 366, 664 368" fill="none" stroke="#46e6ff" stroke-width="2.5"/>
+  <text x="530" y="330" fill="#46e6ff" font-size="13">river → sea</text>
+
+  <!-- cliff: open curve pair at NE coast -->
+  <path d="M 600 116 C 640 130, 676 152, 690 168" fill="none" stroke="#ff5ad1" stroke-width="2.5"/>
+  <path d="M 608 104 C 648 118, 684 140, 700 156" fill="none" stroke="#ff5ad1" stroke-width="2.5"/>
+  <text x="630" y="94" fill="#ff5ad1" font-size="13">cliff (open pair)</text>
+
+  <!-- cave on the west hill slope -->
+  <circle cx="250" cy="212" r="7" fill="#0a0d13" stroke="#5b7ba0" stroke-width="2"/>
+  <text x="196" y="196" fill="#7e93a8" font-size="13">cave (tunnel pair)</text>
+
+  <!-- deposit overlays -->
+  <path d="M 250 300 Q 330 282 400 310 Q 430 370 330 386 Q 246 366 250 300 Z" fill="#ff9f43" fill-opacity="0.3" stroke="#ff9f43" stroke-width="2.5" stroke-dasharray="8 5"/>
+  <text x="270" y="352" fill="#ff9f43" font-size="13">siderophile · iron (−1..−3)</text>
+  <path d="M 470 300 Q 560 280 636 306 Q 690 350 592 376 Q 506 356 470 300 Z" fill="#ffd166" fill-opacity="0.25" stroke="#ffd166" stroke-width="2.5" stroke-dasharray="8 5"/>
+  <text x="502" y="368" fill="#ffd166" font-size="13">chalcophile · copper (−2..−4)</text>
+  <g fill="#ff5ad1" stroke="#ff5ad1" stroke-width="1.5">
+    <path d="M 380 208 l 10 14 -8 8 -10 -12 z"/>
+    <path d="M 402 216 l 8 11 -7 7 -9 -10 z"/>
+    <path d="M 392 198 l 7 9 -6 6 -8 -9 z"/>
+  </g>
+  <text x="352" y="188" fill="#ff5ad1" font-size="13">gem pocket</text>
+
+  <text x="34" y="466" fill="#7e93a8" font-size="13">authored with the Godot editor tool · every settled mechanic present: contours, lake/river, cliff+cave, three deposits with level ranges, plants ring · scale "probably big" — finalized while drawing</text>
+</svg>

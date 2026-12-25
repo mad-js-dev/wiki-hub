@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" font-family="Segoe UI, Arial, sans-serif">
+  <rect x="1" y="1" width="898" height="458" rx="12" fill="#0b0f16" stroke="#223349" stroke-width="2"/>
+
+  <g stroke="#151f2c" stroke-width="1">
+    <line x1="50" y1="56" x2="50" y2="420"/><line x1="120" y1="56" x2="120" y2="420"/><line x1="190" y1="56" x2="190" y2="420"/><line x1="260" y1="56" x2="260" y2="420"/><line x1="330" y1="56" x2="330" y2="420"/><line x1="400" y1="56" x2="400" y2="420"/><line x1="470" y1="56" x2="470" y2="420"/><line x1="540" y1="56" x2="540" y2="420"/><line x1="610" y1="56" x2="610" y2="420"/><line x1="680" y1="56" x2="680" y2="420"/><line x1="750" y1="56" x2="750" y2="420"/><line x1="820" y1="56" x2="820" y2="420"/>
+    <line x1="20" y1="90" x2="880" y2="90"/><line x1="20" y1="140" x2="880" y2="140"/><line x1="20" y1="190" x2="880" y2="190"/><line x1="20" y1="240" x2="880" y2="240"/><line x1="20" y1="290" x2="880" y2="290"/><line x1="20" y1="340" x2="880" y2="340"/><line x1="20" y1="390" x2="880" y2="390"/>
+  </g>
+  <text x="34" y="44" fill="#7e93a8" font-size="14">one curve = one altitude level relative to sea level · closed rings and open curves mix in the same numeric store</text>
+
+  <g fill="none">
+    <ellipse cx="450" cy="260" rx="300" ry="152" stroke="#46e6ff" stroke-opacity="0.2" stroke-width="7" transform="rotate(-7 450 260)"/>
+    <ellipse cx="450" cy="260" rx="300" ry="152" stroke="#46e6ff" stroke-width="2.5" transform="rotate(-7 450 260)"/>
+    <ellipse cx="444" cy="255" rx="244" ry="124" stroke="#46e6ff" stroke-opacity="0.2" stroke-width="7" transform="rotate(-10 444 255)"/>
+    <ellipse cx="444" cy="255" rx="244" ry="124" stroke="#46e6ff" stroke-width="2.5" transform="rotate(-10 444 255)"/>
+    <ellipse cx="438" cy="251" rx="198" ry="100" stroke="#7bff7b" stroke-opacity="0.2" stroke-width="7" transform="rotate(-13 438 251)"/>
+    <ellipse cx="438" cy="251" rx="198" ry="100" stroke="#7bff7b" stroke-width="2.5" transform="rotate(-13 438 251)"/>
+    <ellipse cx="432" cy="247" rx="155" ry="78" stroke="#46e6ff" stroke-opacity="0.2" stroke-width="7" transform="rotate(-16 432 247)"/>
+    <ellipse cx="432" cy="247" rx="155" ry="78" stroke="#46e6ff" stroke-width="2.5" transform="rotate(-16 432 247)"/>
+    <ellipse cx="428" cy="243" rx="112" ry="56" stroke="#46e6ff" stroke-opacity="0.2" stroke-width="7" transform="rotate(-19 428 243)"/>
+    <ellipse cx="428" cy="243" rx="112" ry="56" stroke="#46e6ff" stroke-width="2.5" transform="rotate(-19 428 243)"/>
+    <ellipse cx="424" cy="239" rx="68" ry="34" stroke="#ffd166" stroke-width="2.5" transform="rotate(-22 424 239)"/>
+    <ellipse cx="421" cy="237" rx="35" ry="17" stroke="#ff9f43" stroke-width="2.5" transform="rotate(-25 421 237)"/>
+    <ellipse cx="418" cy="235" rx="13" ry="6" stroke="#ff5ad1" stroke-width="2.5"/>
+  </g>
+
+  <path d="M 582 116 C 660 140, 762 120, 886 100" fill="none" stroke="#ff5ad1" stroke-opacity="0.22" stroke-width="7"/>
+  <path d="M 582 116 C 660 140, 762 120, 886 100" fill="none" stroke="#ff5ad1" stroke-width="2.5"/>
+  <path d="M 14 224 C 80 238, 140 214, 199 234" fill="none" stroke="#ff9f43" stroke-width="2.5"/>
+  <path d="M 524 322 C 556 364, 610 398, 672 410 L 726 420" fill="none" stroke="#46e6ff" stroke-opacity="0.22" stroke-width="7"/>
+  <path d="M 524 322 C 556 364, 610 398, 672 410 L 726 420" fill="none" stroke="#46e6ff" stroke-width="2.5"/>
+
+  <text x="466" y="216" fill="#ff5ad1" font-size="14">peak 12</text>
+  <text x="488" y="244" fill="#ff9f43" font-size="14">8</text>
+  <text x="512" y="270" fill="#7e93a8" font-size="14">5</text>
+  <text x="536" y="294" fill="#46e6ff" font-size="14">3</text>
+  <text x="562" y="318" fill="#7bff7b" font-size="14">2</text>
+  <text x="590" y="344" fill="#7e93a8" font-size="14">1</text>
+  <text x="618" y="376" fill="#46e6ff" font-size="14">coast 0</text>
+  <text x="676" y="92" fill="#ff5ad1" font-size="14">cliff (open, exits the edge)</text>
+  <text x="22" y="204" fill="#ff9f43" font-size="14">ridge (open)</text>
+  <text x="664" y="396" fill="#46e6ff" font-size="14">river (open)</text>
+</svg>
