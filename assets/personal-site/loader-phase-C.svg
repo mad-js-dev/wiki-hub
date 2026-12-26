@@ -3,16 +3,34 @@
 <rect x="6" y="6" width="868" height="458" rx="12" fill="#0b0f16"/>
 <rect x="6" y="6" width="868" height="458" rx="12" fill="url(#g)" opacity="0.5"/>
 <rect x="6" y="6" width="868" height="458" rx="12" fill="none" stroke="#223349" stroke-width="2.5"/>
-<text x="24" y="32" font-size="12" fill="#7e93a8" text-anchor="start">LD · BOOTLOADER — PHASE C WIREFRAME v1 (PROPOSAL)</text>
-<text x="856" y="32" font-size="13" fill="#4a5e75" text-anchor="end">ONE SINGLE SITE</text>
-<rect x="24" y="44" width="832" height="406" rx="8" fill="#121a26" stroke="#223349"/>
-<text x="40" y="66" font-size="12" fill="#7e93a8" text-anchor="start">LOADER OVERLAY (full glass, machine chrome beneath)</text>
-<text x="24" y="434" font-size="12" fill="#46e6ff" text-anchor="start">PHASE C — replay beat — dots fade out, replay ×2</text>
-<text x="24" y="452" font-size="11" fill="#7e93a8" text-anchor="start">t≈3.4–5.0s · REPLAYS=2 · .4s fade + 1/2s breath each · slots keep geometry</text>
-<rect x="255" y="176" width="370" height="60" rx="8" fill="none" stroke="#223349"/>
-<text x="276" y="213" font-size="26" fill="#cfe6f5" text-anchor="start">Loading</text>
-<rect x="392" y="205" width="8" height="8" rx="2" fill="#46e6ff" fill-opacity="0.22"/>
-<rect x="410" y="205" width="8" height="8" rx="2" fill="#46e6ff" fill-opacity="0.5"/>
-<rect x="430" y="196" width="12" height="24" rx="2" fill="#46e6ff" fill-opacity="0.25" stroke="#46e6ff" stroke-width="2"/>
-<text x="255" y="272" font-size="12" fill="#7e93a8" text-anchor="start">· double-wink · caret stays solid through replays</text>
+<text x="24" y="32" font-size="12" fill="#7e93a8" text-anchor="start" opacity="1">LD · BOOTLOADER — PHASE C WIREFRAME v2 (PROPOSAL)</text>
+<text x="856" y="32" font-size="13" fill="#4a5e75" text-anchor="end" opacity="1">ONE SINGLE SITE</text>
+  <!-- header: items mount staged left to right -->
+<rect x="24" y="44" width="832" height="44" rx="8" fill="#121a26" stroke="#223349"/>
+<circle cx="40" cy="66" r="5" fill="#46e6ff" fill-opacity="0.85"/>
+<rect x="66" y="55" width="74" height="21" rx="5" fill="none" stroke="#46e6ff" opacity="0.9"/>
+<text x="76" y="70" font-size="11" fill="#cfe6f5" text-anchor="start" opacity="1">$ whois</text>
+<rect x="170" y="55" width="106" height="21" rx="5" fill="none" stroke="#223349" opacity="1.0"/>
+<text x="180" y="70" font-size="11" fill="#7e93a8" text-anchor="start" opacity="1">ED.01 / 2026</text>
+<rect x="560" y="55" width="176" height="21" rx="5" fill="none" stroke="#223349" opacity="1.0"/>
+<text x="570" y="70" font-size="11" fill="#7e93a8" text-anchor="start" opacity="1">STATUS: OPEN TO WORK</text>
+<rect x="776" y="55" width="64" height="21" rx="5" fill="none" stroke="#223349" opacity="1.0"/>
+<text x="786" y="70" font-size="11" fill="#7e93a8" text-anchor="start" opacity="1">BURGER</text>
+  <!-- footer: items mount staged -->
+<rect x="24" y="398" width="832" height="36" rx="8" fill="#121a26" stroke="#223349"/>
+<rect x="40" y="405" width="84" height="21" rx="5" fill="none" stroke="#223349" opacity="1.0"/>
+<text x="50" y="420" font-size="10" fill="#7e93a8" text-anchor="start" opacity="1">MODE</text>
+<circle cx="170" cy="416" r="11" fill="none" stroke="#46e6ff" stroke-width="2" opacity="1.0"/>
+<text x="188" y="420" font-size="10" fill="#7e93a8" text-anchor="start" opacity="1">THEME KNOB</text>
+<rect x="420" y="405" width="170" height="21" rx="5" fill="none" stroke="#223349" opacity="1.0"/>
+<text x="430" y="420" font-size="10" fill="#7e93a8" text-anchor="start" opacity="1">SESSION: brais UTC-3</text>
+<rect x="640" y="405" width="130" height="21" rx="5" fill="none" stroke="#223349" opacity="1.0"/>
+<text x="650" y="420" font-size="10" fill="#7e93a8" text-anchor="start" opacity="1">PORTFOLIO.SYNC 87%</text>
+  <!-- loader stack (centered) -->
+<rect x="255" y="168" width="370" height="56" rx="8" fill="none" stroke="#223349"/>
+<text x="276" y="205" font-size="24" fill="#cfe6f5" text-anchor="start" opacity="1">Loading</text>
+<rect x="392" y="199" width="8" height="8" rx="2" fill="#46e6ff" fill-opacity="0.22"/>
+<rect x="410" y="199" width="8" height="8" rx="2" fill="#46e6ff" fill-opacity="0.5"/>
+<rect x="430" y="188" width="12" height="24" rx="2" fill="#46e6ff" fill-opacity="0.25" stroke="#46e6ff" stroke-width="2"/>
+<text x="255" y="340" font-size="12" fill="#7e93a8" text-anchor="start" opacity="1">· double-wink · caret solid through replays</text>
 </svg>

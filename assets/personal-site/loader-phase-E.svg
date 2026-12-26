@@ -3,19 +3,16 @@
 <rect x="6" y="6" width="868" height="458" rx="12" fill="#0b0f16"/>
 <rect x="6" y="6" width="868" height="458" rx="12" fill="url(#g)" opacity="0.5"/>
 <rect x="6" y="6" width="868" height="458" rx="12" fill="none" stroke="#223349" stroke-width="2.5"/>
-<text x="24" y="32" font-size="12" fill="#7e93a8" text-anchor="start">LD · BOOTLOADER — PHASE E WIREFRAME v1 (PROPOSAL)</text>
-<text x="856" y="32" font-size="13" fill="#4a5e75" text-anchor="end">ONE SINGLE SITE</text>
-<rect x="24" y="44" width="832" height="406" rx="8" fill="#121a26" stroke="#223349"/>
-<text x="40" y="66" font-size="12" fill="#7e93a8" text-anchor="start">LOADER OVERLAY (full glass, machine chrome beneath)</text>
-<text x="24" y="434" font-size="12" fill="#46e6ff" text-anchor="start">PHASE E — exit — whole stack fades, hands over to intro</text>
-<text x="24" y="452" font-size="11" fill="#7e93a8" text-anchor="start">380ms hold to EXIT_MS 420 fade · next ceremony phase 01 (deco $)</text>
-<rect x="120" y="128" width="300" height="9" rx="4" fill="#223349"/>
-<rect x="120" y="156" width="272" height="9" rx="4" fill="#223349"/>
-<rect x="120" y="184" width="244" height="9" rx="4" fill="#223349"/>
-<rect x="120" y="212" width="216" height="9" rx="4" fill="#223349"/>
-<rect x="648" y="110" width="200" height="170" rx="8" fill="#121a26" stroke="#223349" stroke-dasharray="4 3"/>
-<text x="676" y="200" font-size="11" fill="#7e93a8" text-anchor="start">HOME ENTERS NEXT</text>
-<rect x="255" y="176" width="370" height="60" rx="8" fill="none" stroke="#223349"/>
-<text x="330" y="213" font-size="22" fill="#cfe6f5" text-anchor="start">Loading . . .</text>
-<text x="255" y="344" font-size="12" fill="#7e93a8" text-anchor="start">· loader word + boot block fade together, as one · machine chrome stays</text>
+<text x="24" y="32" font-size="12" fill="#7e93a8" text-anchor="start" opacity="1">LD · BOOTLOADER — PHASE E WIREFRAME v2 (PROPOSAL)</text>
+<text x="856" y="32" font-size="13" fill="#4a5e75" text-anchor="end" opacity="1">ONE SINGLE SITE</text>
+<rect x="120" y="128" width="300" height="9" rx="2" fill="#2a3c55" opacity="0.5"/>
+<rect x="120" y="156" width="272" height="9" rx="2" fill="#2a3c55" opacity="0.5"/>
+<rect x="120" y="184" width="244" height="9" rx="2" fill="#2a3c55" opacity="0.5"/>
+<rect x="120" y="212" width="216" height="9" rx="2" fill="#2a3c55" opacity="0.5"/>
+<rect x="648" y="110" width="200" height="170" rx="8" fill="#121a26" stroke="#223349" opacity="1" stroke-dasharray="4 3"/>
+<text x="676" y="200" font-size="11" fill="#7e93a8" text-anchor="start" opacity="1">HOME ENTERS NEXT</text>
+  <!-- loader stack (centered) -->
+<rect x="255" y="168" width="370" height="56" rx="8" fill="none" stroke="#223349"/>
+<text x="276" y="205" font-size="22" fill="#cfe6f5" text-anchor="start" opacity="0.4">Loading . . .</text>
+<text x="255" y="344" font-size="12" fill="#7e93a8" text-anchor="start" opacity="1">· loader fades as one · header/footer never fade — they handed the stage over</text>
 </svg>
