@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="470" viewBox="0 0 880 470">
+<rect x="0" y="0" width="880" height="470" fill="#0b0f16" rx="12"/>
+<rect x="6" y="6" width="868" height="458" fill="none" stroke="#223349" rx="12"/>
+<line x1="40" y1="20" x2="40" y2="450" stroke="#1b2939" opacity=".35"/>
+<line x1="100" y1="20" x2="100" y2="450" stroke="#1b2939" opacity=".35"/>
+<line x1="160" y1="20" x2="160" y2="450" stroke="#1b2939" opacity=".35"/>
+<line x1="220" y1="20" x2="220" y2="450" stroke="#1b2939" opacity=".35"/>
+<line x1="280" y1="20" x2="280" y2="450" stroke="#1b2939" opacity=".35"/>
+<line x1="340" y1="20" x2="340" y2="450" stroke="#1b2939" opacity=".35"/>
+<line x1="400" y1="20" x2="400" y2="450" stroke="#1b2939" opacity=".35"/>
+<line x1="460" y1="20" x2="460" y2="450" stroke="#1b2939" opacity=".35"/>
+<line x1="520" y1="20" x2="520" y2="450" stroke="#1b2939" opacity=".35"/>
+<line x1="580" y1="20" x2="580" y2="450" stroke="#1b2939" opacity=".35"/>
+<line x1="640" y1="20" x2="640" y2="450" stroke="#1b2939" opacity=".35"/>
+<line x1="700" y1="20" x2="700" y2="450" stroke="#1b2939" opacity=".35"/>
+<line x1="760" y1="20" x2="760" y2="450" stroke="#1b2939" opacity=".35"/>
+<line x1="820" y1="20" x2="820" y2="450" stroke="#1b2939" opacity=".35"/>
+<line x1="24" y1="30" x2="856" y2="30" stroke="#1b2939" opacity=".35"/>
+<line x1="24" y1="85" x2="856" y2="85" stroke="#1b2939" opacity=".35"/>
+<line x1="24" y1="140" x2="856" y2="140" stroke="#1b2939" opacity=".35"/>
+<line x1="24" y1="195" x2="856" y2="195" stroke="#1b2939" opacity=".35"/>
+<line x1="24" y1="250" x2="856" y2="250" stroke="#1b2939" opacity=".35"/>
+<line x1="24" y1="305" x2="856" y2="305" stroke="#1b2939" opacity=".35"/>
+<line x1="24" y1="360" x2="856" y2="360" stroke="#1b2939" opacity=".35"/>
+<line x1="24" y1="415" x2="856" y2="415" stroke="#1b2939" opacity=".35"/>
+<text x="20" y="28" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#7e93a8" font-weight="normal" letter-spacing="1" opacity="1">MACHINE GLASS — LOADER OVERLAY</text>
+<rect x="20" y="40" width="160" height="5" fill="#2a3c55" opacity="1" rx="2"/>
+<text x="24" y="412" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#7bff7b" font-weight="bold" letter-spacing="2" opacity="1">PHASE A</text>
+<text x="160" y="412" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#cfe6f5" font-weight="normal" letter-spacing="0" opacity="1">PAGE LOAD — WORD TYPES CHAR BY CHAR</text>
+<text x="24" y="440" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#7e93a8" font-weight="normal" letter-spacing="0" opacity="1">t=0→0.5s · fixed 1ch slots · blur-ignite in place · caret rides (solid)</text>
+<text x="290" y="213" font-family="Segoe UI, Arial, sans-serif" font-size="26" fill="#cfe6f5" font-weight="bold" letter-spacing="0" opacity="1">L</text>
+<text x="312" y="213" font-family="Segoe UI, Arial, sans-serif" font-size="26" fill="#cfe6f5" font-weight="bold" letter-spacing="0" opacity="1">o</text>
+<text x="334" y="213" font-family="Segoe UI, Arial, sans-serif" font-size="26" fill="#cfe6f5" font-weight="bold" letter-spacing="0" opacity="1">a</text>
+<text x="356" y="213" font-family="Segoe UI, Arial, sans-serif" font-size="26" fill="#cfe6f5" font-weight="bold" letter-spacing="0" opacity="1">d</text>
+<text x="380" y="213" font-family="Segoe UI, Arial, sans-serif" font-size="26" fill="#cfe6f5" font-weight="bold" letter-spacing="0" opacity="1">i</text>
+<text x="394" y="213" font-family="Segoe UI, Arial, sans-serif" font-size="26" fill="#cfe6f5" font-weight="bold" letter-spacing="0" opacity="1">n</text>
+<text x="418" y="213" font-family="Segoe UI, Arial, sans-serif" font-size="26" fill="#cfe6f5" font-weight="bold" letter-spacing="0" opacity="1">g</text>
+<text x="444" y="213" font-family="Segoe UI, Arial, sans-serif" font-size="26" fill="#cfe6f5" font-weight="bold" letter-spacing="0" opacity="1">.</text>
+<text x="458" y="213" font-family="Segoe UI, Arial, sans-serif" font-size="26" fill="#cfe6f5" font-weight="bold" letter-spacing="0" opacity="1">.</text>
+<rect x="476" y="192" width="9" height="30" fill="#7bff7b"/>
+<text x="255" y="272" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#7e93a8" font-weight="normal" letter-spacing="0" opacity="1">· settled chars never move · caret = overlay riding at n×1ch</text>
+</svg>

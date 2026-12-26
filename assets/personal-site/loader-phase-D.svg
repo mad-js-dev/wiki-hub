@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="470" viewBox="0 0 880 470">
+<rect x="0" y="0" width="880" height="470" fill="#0b0f16" rx="12"/>
+<rect x="6" y="6" width="868" height="458" fill="none" stroke="#223349" rx="12"/>
+<line x1="40" y1="20" x2="40" y2="450" stroke="#1b2939" opacity=".35"/>
+<line x1="100" y1="20" x2="100" y2="450" stroke="#1b2939" opacity=".35"/>
+<line x1="160" y1="20" x2="160" y2="450" stroke="#1b2939" opacity=".35"/>
+<line x1="220" y1="20" x2="220" y2="450" stroke="#1b2939" opacity=".35"/>
+<line x1="280" y1="20" x2="280" y2="450" stroke="#1b2939" opacity=".35"/>
+<line x1="340" y1="20" x2="340" y2="450" stroke="#1b2939" opacity=".35"/>
+<line x1="400" y1="20" x2="400" y2="450" stroke="#1b2939" opacity=".35"/>
+<line x1="460" y1="20" x2="460" y2="450" stroke="#1b2939" opacity=".35"/>
+<line x1="520" y1="20" x2="520" y2="450" stroke="#1b2939" opacity=".35"/>
+<line x1="580" y1="20" x2="580" y2="450" stroke="#1b2939" opacity=".35"/>
+<line x1="640" y1="20" x2="640" y2="450" stroke="#1b2939" opacity=".35"/>
+<line x1="700" y1="20" x2="700" y2="450" stroke="#1b2939" opacity=".35"/>
+<line x1="760" y1="20" x2="760" y2="450" stroke="#1b2939" opacity=".35"/>
+<line x1="820" y1="20" x2="820" y2="450" stroke="#1b2939" opacity=".35"/>
+<line x1="24" y1="30" x2="856" y2="30" stroke="#1b2939" opacity=".35"/>
+<line x1="24" y1="85" x2="856" y2="85" stroke="#1b2939" opacity=".35"/>
+<line x1="24" y1="140" x2="856" y2="140" stroke="#1b2939" opacity=".35"/>
+<line x1="24" y1="195" x2="856" y2="195" stroke="#1b2939" opacity=".35"/>
+<line x1="24" y1="250" x2="856" y2="250" stroke="#1b2939" opacity=".35"/>
+<line x1="24" y1="305" x2="856" y2="305" stroke="#1b2939" opacity=".35"/>
+<line x1="24" y1="360" x2="856" y2="360" stroke="#1b2939" opacity=".35"/>
+<line x1="24" y1="415" x2="856" y2="415" stroke="#1b2939" opacity=".35"/>
+<text x="20" y="28" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#7e93a8" font-weight="normal" letter-spacing="1" opacity="1">MACHINE GLASS — LOADER OVERLAY</text>
+<rect x="20" y="40" width="160" height="5" fill="#2a3c55" opacity="1" rx="2"/>
+<text x="24" y="412" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#7bff7b" font-weight="bold" letter-spacing="2" opacity="1">PHASE D</text>
+<text x="160" y="412" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#cfe6f5" font-weight="normal" letter-spacing="0" opacity="1">BOOT DECOR — QUICK LINE-BY-LINE UNDER THE WORD</text>
+<text x="24" y="440" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#7e93a8" font-weight="normal" letter-spacing="0" opacity="1">t≈5.2s+ · 6 lines ×95ms · stack lifts once, positions locked (108px block)</text>
+<rect x="255" y="130" width="370" height="54" fill="none" stroke="#7bff7b" stroke-width="2.5" stroke-opacity="0.22" opacity="1" rx="3"/>
+<rect x="255" y="130" width="370" height="54" fill="none" stroke="#7bff7b" stroke-width="2.5" opacity="1" rx="3"/>
+<text x="300" y="166" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#cfe6f5" font-weight="bold" letter-spacing="0" opacity="1">Loading . . .</text>
+<text x="262" y="214" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#cfe6f5" font-weight="normal" letter-spacing="0" opacity="1.0">00:00.01 [ OK ] network.link</text>
+<text x="262" y="231" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#cfe6f5" font-weight="normal" letter-spacing="0" opacity="0.85">00:00.04 portfolio.mount</text>
+<text x="262" y="248" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#cfe6f5" font-weight="normal" letter-spacing="0" opacity="0.68">00:00.08 cv.compile</text>
+<text x="262" y="265" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#7e93a8" font-weight="normal" letter-spacing="0" opacity="0.48">00:00.11 blog.stream</text>
+<text x="262" y="282" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#7e93a8" font-weight="normal" letter-spacing="0" opacity="0.26">00:00.14 contact.listen</text>
+<text x="262" y="299" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#7bff7b" font-weight="normal" letter-spacing="0" opacity="0.06">all systems READY</text>
+<text x="640" y="240" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#7e93a8" font-weight="normal" letter-spacing="0" opacity="1">lines light at</text>
+<text x="640" y="254" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#46e6ff" font-weight="normal" letter-spacing="0" opacity="1">×95ms</text>
+<text x="255" y="350" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#7e93a8" font-weight="normal" letter-spacing="0" opacity="1">· the whole centered stack lifts together — nothing re-centers</text>
+</svg>
